@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T13:05:26.152Z",
+  "lastUpdated": "2026-11-29T21:24:10.525Z",
   "portalUrl": "https://wbtenders.gov.in",
   "authorities": [
     {
@@ -94,6 +94,42 @@
     }
   ],
   "tenders": [
+    {
+      "id": "ten-s24p-20261127-notice-inviting-e-tender-for-supply-installation",
+      "nitNumber": "S24P/20261127",
+      "authorityId": "s24p-district",
+      "authorityName": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসন (s24pgs.gov.in)",
+      "department": "দক্ষিণ ২৪ পরগনা জেলা ও মহকুমা দপ্তর",
+      "title": "NOTICE INVITING e-TENDER FOR SUPPLY, INSTALLATION, TESTING &#038; COMMISSIONING OF IT NETWORKING AND COMPUTING INFRASTRUCTURE AT D.I.O, N.I.C OFFICE, SOUTH 24 PARGANAS.",
+      "titleEn": "NOTICE INVITING e-TENDER FOR SUPPLY, INSTALLATION, TESTING &#038; COMMISSIONING OF IT NETWORKING AND COMPUTING INFRASTRUCTURE AT D.I.O, N.I.C OFFICE, SOUTH 24 PARGANAS.",
+      "category": "জেলা ও মহকুমা ই-টেন্ডার",
+      "location": "বারুইপুর / দক্ষিণ ২৪ পরগনা",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "দরপত্র নথি অনুযায়ী",
+      "publishDate": "২০২৬-১১-২৭",
+      "closingDate": "২০২৬-১২-২০",
+      "status": "active",
+      "eligibility": "সংশ্লিষ্ট সরকারি তালিকাভুক্ত ঠিকাদার ও সংস্থা।",
+      "sourceUrl": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2026/11/17957831996754.pdf"
+    },
+    {
+      "id": "ten-s24p-20261127-notice-inviting-tender-two-cover-system-e-procur",
+      "nitNumber": "S24P/20261127",
+      "authorityId": "s24p-district",
+      "authorityName": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসন (s24pgs.gov.in)",
+      "department": "দক্ষিণ ২৪ পরগনা জেলা ও মহকুমা দপ্তর",
+      "title": "NOTICE INVITING TENDER (TWO COVER SYSTEM) (E-PROCUREMENT) NIT No. WBAGR/SC-JAL/NIT(e)-1/26-27 (Sl. No. 01 to 20) Tender ID: 2026_DOA_5089290_1 to 20",
+      "titleEn": "NOTICE INVITING TENDER (TWO COVER SYSTEM) (E-PROCUREMENT) NIT No. WBAGR/SC-JAL/NIT(e)-1/26-27 (Sl. No. 01 to 20) Tender ID: 2026_DOA_5089290_1 to 20",
+      "category": "জেলা ও মহকুমা ই-টেন্ডার",
+      "location": "বারুইপুর / দক্ষিণ ২৪ পরগনা",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "দরপত্র নথি অনুযায়ী",
+      "publishDate": "২০২৬-১১-২৭",
+      "closingDate": "২০২৬-১২-২০",
+      "status": "active",
+      "eligibility": "সংশ্লিষ্ট সরকারি তালিকাভুক্ত ঠিকাদার ও সংস্থা।",
+      "sourceUrl": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2026/11/17957816792090.pdf"
+    },
     {
       "id": "ten-wbpwd-brp-2026-1129-subdiv-road",
       "nitNumber": "WBPWD/EE/S24PGSD/e-NIT-34/2026-27",
