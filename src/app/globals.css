@@ -3,17 +3,19 @@
 @tailwind utilities;
 
 :root {
-  --color-primary: #142B4A;
-  --color-primary-light: #245B91;
-  --color-accent: #F28C28;
-  --color-breaking: #D93636;
-  --color-success: #23845B;
-  --color-background: #F5F7FA;
-  --color-surface: #FFFFFF;
-  --color-text: #202938;
-  --color-muted: #667085;
-  --color-border: #E4E7EC;
-  --content-width: 1200px;
+  --ink: #14262e;
+  --muted: #5b6b72;
+  --paper: #f6f8f5;
+  --card: #ffffff;
+  --line: #dde5e0;
+  --river: #0d5c63;
+  --river-d: #08393e;
+  --river-t: #e3f0ee;
+  --guava: #d6455d;
+  --guava-t: #fdeaee;
+  --leaf: #3b7a3d;
+  --sun: #f2b134;
+  --r: 10px;
 }
 
 html {
@@ -22,11 +24,12 @@ html {
 }
 
 body {
-  font-family: var(--font-noto-bengali), var(--font-inter), sans-serif;
-  background-color: var(--color-background);
-  color: var(--color-text);
-  font-size: 18px;
-  line-height: 1.85;
+  margin: 0;
+  font-family: var(--font-hind), system-ui, sans-serif;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-size: 17px;
+  line-height: 1.75;
   letter-spacing: 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -34,90 +37,62 @@ body {
 
 @media (min-width: 768px) {
   body {
-    font-size: 19px;
+    font-size: 18px;
   }
 }
 
-:lang(en) {
-  font-family: var(--font-inter), var(--font-noto-bengali), sans-serif;
-  line-height: 1.65;
-}
-
-/* Never use italic for Bengali */
 em, i, .italic {
   font-style: normal !important;
 }
 
-/* Scaled Bengali Typography System */
+h1, h2, h3, h4 {
+  font-family: var(--font-serif-bn), var(--font-hind), serif;
+  line-height: 1.32;
+  letter-spacing: 0;
+}
+
 h1 {
   font-size: 30px;
-  line-height: 1.3;
-  letter-spacing: 0;
-  font-weight: 700;
+  font-weight: 800;
 }
 @media (min-width: 768px) {
   h1 {
-    font-size: 42px;
+    font-size: 44px;
   }
 }
 
 h2 {
   font-size: 24px;
-  line-height: 1.38;
-  letter-spacing: 0;
   font-weight: 700;
 }
 @media (min-width: 768px) {
   h2 {
-    font-size: 32px;
+    font-size: 30px;
   }
 }
 
 h3 {
   font-size: 19px;
-  line-height: 1.4;
-  letter-spacing: 0;
   font-weight: 700;
 }
 @media (min-width: 768px) {
   h3 {
-    font-size: 23px;
+    font-size: 22px;
   }
 }
 
-h4 {
-  font-size: 18px;
-  line-height: 1.45;
-  letter-spacing: 0;
-  font-weight: 600;
-}
-@media (min-width: 768px) {
-  h4 {
-    font-size: 20px;
-  }
-}
-
-/* Phone numbers optical scale */
 .phone-display {
-  font-family: var(--font-inter), var(--font-noto-bengali), sans-serif;
   font-size: 18px;
   line-height: 1.25;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-@media (min-width: 768px) {
-  .phone-display {
-    font-size: 20px;
-  }
-}
 
-/* Ensure informative micro-text never drops below 14px */
 .text-xs, .text-\[10px\], .text-\[11px\], .text-\[12px\], .text-\[13px\] {
   font-size: 14px !important;
   line-height: 1.5 !important;
 }
 
-/* Readable paragraph size inside article/content bodies */
 article p, .prose p {
   font-size: 18px;
   line-height: 1.85;
@@ -126,10 +101,6 @@ article p, .prose p {
   article p, .prose p {
     font-size: 19px;
   }
-}
-
-.prose-measure {
-  max-width: 700px;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -141,8 +112,54 @@ article p, .prose p {
 }
 
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
-  outline: 2px solid var(--color-primary-light);
+  outline: 3px solid var(--sun);
   outline-offset: 2px;
+}
+
+/* Mockup Hero Curved Bottom & Live Pulse */
+.hero-river {
+  background-color: var(--river);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+.hero-river::before {
+  content: "";
+  position: absolute;
+  inset: auto -5% -1px -5%;
+  height: 84px;
+  background: var(--paper);
+  clip-path: ellipse(60% 100% at 50% 100%);
+  pointer-events: none;
+}
+
+@keyframes pulseDot {
+  0% { box-shadow: 0 0 0 0 rgba(214, 69, 93, 0.55); }
+  70% { box-shadow: 0 0 0 8px rgba(214, 69, 93, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(214, 69, 93, 0); }
+}
+
+.live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--guava);
+  animation: pulseDot 1.8s infinite;
+}
+
+/* GPU-Composited 3D Depth */
+.card-3d {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.2s ease;
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-3d:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px -10px rgba(8, 57, 62, 0.14);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -152,36 +169,4 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-}
-
-/* GPU-Composited 3D Depth System (0 KB JS) */
-.perspective-1000 {
-  perspective: 1000px;
-}
-
-.preserve-3d {
-  transform-style: preserve-3d;
-}
-
-.card-3d {
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-              border-color 0.2s ease;
-  will-change: transform;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .card-3d:hover {
-    transform: translateY(-4px) translateZ(8px);
-    box-shadow: 0 18px 36px -12px rgba(20, 43, 74, 0.14);
-  }
-}
-
-@keyframes float3d {
-  0%, 100% { transform: translateY(0px) rotateX(2deg) rotateY(-4deg); }
-  50% { transform: translateY(-6px) rotateX(4deg) rotateY(-2deg); }
-}
-
-.hero-float-3d {
-  animation: float3d 6s ease-in-out infinite;
 }

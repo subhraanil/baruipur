@@ -27,7 +27,7 @@ export default function VerificationBadge({
   return (
     <div className="inline-flex flex-wrap items-center gap-2 text-[14px]">
       {verifiedAt && sourceName ? (
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#23845B] border border-emerald-200 font-semibold">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#eef7ee] text-[#3b7a3d] border border-[#cde6cd] font-semibold">
           <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>
             যাচাইকৃত · {verifiedAt} ·{' '}
@@ -41,13 +41,13 @@ export default function VerificationBadge({
           </span>
         </span>
       ) : updatedAt ? (
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5F7FA] text-[#667085] border border-[#E4E7EC] font-medium">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f6f8f5] text-[#5b6b72] border border-[#dde5e0] font-medium">
           <Clock className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>আপডেট করা হয়েছে {updatedAt}</span>
         </span>
       ) : null}
 
-      <a href={reportHref} className="text-[#245B91] font-medium hover:underline">
+      <a href={reportHref} className="text-[#0d5c63] font-medium hover:underline">
         ভুল তথ্য জানান
       </a>
     </div>

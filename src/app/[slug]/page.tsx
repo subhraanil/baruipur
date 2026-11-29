@@ -347,13 +347,13 @@ export default function PostSlugPage({ params }: PostPageProps) {
           </div>
 
           {/* Headline */}
-          <h1 className="text-[30px] sm:text-[42px] font-bold text-[#142B4A] leading-[1.3] mb-4">
+          <h1 className="text-[30px] sm:text-[42px] font-bold text-[#0d5c63] leading-[1.3] mb-4">
             {article.title}
           </h1>
 
           {/* Subheading / Summary */}
           {article.summary && (
-            <p className="text-[18px] sm:text-[19px] text-[#202938] font-medium border-l-4 border-[#F28C28] pl-4 py-2 mb-6 bg-amber-50/50 rounded-r-xl leading-[1.85]">
+            <p className="text-[18px] sm:text-[19px] text-[#14262e] font-medium border-l-4 border-[#f2b134] pl-4 py-2 mb-6 bg-amber-50/50 rounded-r-xl leading-[1.85]">
               {article.summary}
             </p>
           )}

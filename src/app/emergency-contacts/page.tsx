@@ -85,14 +85,14 @@ export default function EmergencyContactsPage() {
 
   return (
     <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-10">
-      <nav className="flex items-center gap-1.5 text-[14px] text-[#667085] mb-6">
-        <a href="/" className="hover:text-[#245B91] font-medium">প্রচ্ছদ</a>
+      <nav className="flex items-center gap-1.5 text-[14px] text-[#5b6b72] mb-6">
+        <a href="/" className="hover:text-[#0d5c63] font-medium">প্রচ্ছদ</a>
         <ChevronRight className="w-4 h-4 text-slate-400" />
-        <span className="text-[#142B4A] font-bold">জরুরি হেল্পলাইন নম্বর</span>
+        <span className="text-[#0d5c63] font-bold">জরুরি হেল্পলাইন নম্বর</span>
       </nav>
 
-      <div className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm">
-        <div className="inline-flex items-center gap-2 bg-[#D93636] text-white text-[14px] font-bold px-3 py-1 rounded-md mb-4">
+      <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm">
+        <div className="inline-flex items-center gap-2 bg-[#d6455d] text-white text-[14px] font-bold px-3 py-1 rounded-md mb-4">
           <Phone className="w-4 h-4" />
           ২৪x৭ সিটিজেন জরুরি হেল্পলাইন
         </div>

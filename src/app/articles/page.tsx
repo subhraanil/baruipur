@@ -44,7 +44,7 @@ export default function ArticlesPage() {
     }));
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] py-8 px-4 sm:px-6">
+    <div className="min-h-screen bg-[#f6f8f5] py-8 px-4 sm:px-6">
       <div className="max-w-[1200px] mx-auto">
         <PageHero
           breadcrumbLabel="আর্টিকেল ও ব্লগ"

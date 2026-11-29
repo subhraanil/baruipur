@@ -25,11 +25,11 @@ export default function NoticesPage() {
   const departments = getNoticeDepartments();
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] py-8 px-4 sm:px-6">
+    <div className="min-h-screen bg-[#f6f8f5] py-8 px-4 sm:px-6">
       <div className="max-w-[1200px] mx-auto space-y-6">
         {/* Page Hero Header */}
-        <div className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 shadow-sm space-y-4">
-          <div className="inline-flex items-center gap-1.5 bg-[#F28C28] text-slate-950 px-3 py-1 rounded-md text-[14px] font-bold">
+        <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 shadow-sm space-y-4">
+          <div className="inline-flex items-center gap-1.5 bg-[#f2b134] text-slate-950 px-3 py-1 rounded-md text-[14px] font-bold">
             <Bell className="w-4 h-4" />
             <span>প্রশাসনিক নোটিস ও সার্কুলার ডেস্ক</span>
           </div>
@@ -42,7 +42,7 @@ export default function NoticesPage() {
             বারুইপুর পৌরসভা, মহকুমা শাসক দপ্তর (SDO), মহকুমা হাসপাতাল, আদালত, পঞ্চায়েত, বিদ্যুৎ দপ্তর (WBSEDCL), পরিবহণ দপ্তর ও পুলিশ জেলার সমস্ত বিজ্ঞপ্তি ও অফিসিয়াল PDF।
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 pt-3 text-[14px] text-slate-300 border-t border-[#1f3d66]">
+          <div className="flex flex-wrap items-center gap-4 pt-3 text-[14px] text-slate-300 border-t border-[#08393e]">
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
               <span>যাচাইকৃত অফিশিয়াল মেমো ও সার্কুলার</span>

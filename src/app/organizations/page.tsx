@@ -72,16 +72,16 @@ export default function OrganizationsPage() {
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
         {/* Breadcrumb */}
-        <nav className="flex items-center space-x-2 text-[14px] text-[#667085] mb-6">
-          <a href="/" className="hover:text-[#245B91] transition">প্রচ্ছদ</a>
+        <nav className="flex items-center space-x-2 text-[14px] text-[#5b6b72] mb-6">
+          <a href="/" className="hover:text-[#0d5c63] transition">প্রচ্ছদ</a>
           <span>/</span>
-          <span className="text-[#142B4A] font-bold">সংস্থা, ক্লাব ও সংগঠন</span>
+          <span className="text-[#0d5c63] font-bold">সংস্থা, ক্লাব ও সংগঠন</span>
         </nav>
 
         {/* Hero Banner */}
-        <div className="bg-[#142B4A] rounded-2xl p-6 sm:p-10 text-white shadow-sm mb-8 relative overflow-hidden">
+        <div className="bg-[#0d5c63] rounded-2xl p-6 sm:p-10 text-white shadow-sm mb-8 relative overflow-hidden">
           <div className="relative z-10 max-w-3xl">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-[14px] font-bold bg-[#F28C28] text-slate-950 mb-4">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-[14px] font-bold bg-[#f2b134] text-slate-950 mb-4">
               <ShieldCheck className="w-4 h-4" />
               যাচাইকৃত স্থানীয় ডিরেক্টরি • ২৬ নভেম্বর ২০২৬
             </span>
@@ -101,9 +101,9 @@ export default function OrganizationsPage() {
         <OrganizationsListClient initialOrgs={allOrgs} />
 
         {/* Submission Call To Action */}
-        <section className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6 mt-10">
+        <section className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6 mt-10">
           <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-1 text-[14px] font-bold bg-[#F28C28] text-slate-950 px-3 py-1 rounded-md mb-3">
+            <span className="inline-flex items-center gap-1 text-[14px] font-bold bg-[#f2b134] text-slate-950 px-3 py-1 rounded-md mb-3">
               <Sparkles className="w-4 h-4" />
               ডিরেক্টরি অন্তর্ভুক্তি
             </span>

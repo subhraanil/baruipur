@@ -153,16 +153,16 @@ export default function PlacesIndexPage() {
       />
 
       {/* Breadcrumb */}
-      <nav className="flex items-center gap-1.5 text-[14px] text-[#667085] mb-6">
-        <a href="/" className="hover:text-[#245B91] font-medium">প্রচ্ছদ</a>
+      <nav className="flex items-center gap-1.5 text-[14px] text-[#5b6b72] mb-6">
+        <a href="/" className="hover:text-[#0d5c63] font-medium">প্রচ্ছদ</a>
         <ChevronRight className="w-4 h-4 text-slate-400" />
-        <span className="text-[#142B4A] font-bold">গুরুত্বপূর্ণ স্থান ও নির্দেশিকা</span>
+        <span className="text-[#0d5c63] font-bold">গুরুত্বপূর্ণ স্থান ও নির্দেশিকা</span>
       </nav>
 
       {/* Hero Header */}
-      <div className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm">
+      <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm">
         <div className="max-w-3xl">
-          <span className="inline-flex items-center gap-1.5 bg-[#F28C28] text-slate-950 text-[14px] font-bold px-3 py-1 rounded-md mb-4">
+          <span className="inline-flex items-center gap-1.5 bg-[#f2b134] text-slate-950 text-[14px] font-bold px-3 py-1 rounded-md mb-4">
             <Landmark className="w-4 h-4" />
             বারুইপুর পরিচিতি • সর্বশেষ যাচাই: ২৬ নভেম্বর ২০২৬
           </span>
@@ -204,7 +204,7 @@ export default function PlacesIndexPage() {
           </div>
 
           <div>
-            <h3 className="text-[20px] font-bold text-[#142B4A] mb-2">
+            <h3 className="text-[20px] font-bold text-[#0d5c63] mb-2">
               জরুরি যোগাযোগ ও হেল্পলাইন ডিরেক্টরি (Emergency Contacts)
             </h3>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 mb-4 space-y-2 text-[15px]">
@@ -216,7 +216,7 @@ export default function PlacesIndexPage() {
               <p><strong>বারুইপুর বিডিও অফিস (BDO Office):</strong> <span className="phone-display">033-2433-8221</span></p>
             </div>
 
-            <h3 className="text-[20px] font-bold text-[#142B4A] mb-2">
+            <h3 className="text-[20px] font-bold text-[#0d5c63] mb-2">
               বারুইপুরের শীর্ষ পর্যটন ও দর্শনীয় কেন্দ্রসমূহ
             </h3>
             <p className="text-slate-600">

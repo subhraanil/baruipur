@@ -1,33 +1,33 @@
 import type { Metadata } from 'next';
-import { Noto_Sans_Bengali, Inter } from 'next/font/google';
+import { Hind_Siliguri, Noto_Serif_Bengali } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import MobileBottomNav from '@/components/MobileBottomNav';
 import TrackingHead from '@/components/TrackingHead';
 
-const notoSansBengali = Noto_Sans_Bengali({
+const hindSiliguri = Hind_Siliguri({
   subsets: ['bengali', 'latin'],
   weight: ['400', '500', '600', '700'],
   display: 'swap',
-  variable: '--font-noto-bengali',
+  variable: '--font-hind',
 });
 
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+const notoSerifBengali = Noto_Serif_Bengali({
+  subsets: ['bengali', 'latin'],
+  weight: ['600', '700', '800'],
   display: 'swap',
-  variable: '--font-inter',
+  variable: '--font-serif-bn',
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://baruipur.online'),
   title: {
-    default: 'বারুইপুর অনলাইন | নাগরিক তথ্যকোষ, স্বাস্থ্য, স্থান, সরকারি নোটিস ও ই-টেন্ডার ডিরেক্টরি',
+    default: 'বারুইপুর অনলাইন | নাগরিক তথ্যকোষ, স্বাস্থ্য, সরকারি নোটিস ও ই-টেন্ডার',
     template: '%s | বারুইপুর অনলাইন',
   },
   description:
-    'বারুইপুর মহকুমা ও পৌরসভার যাচাইকৃত নাগরিক ডিরেক্টরি: হাসপাতাল ও বিশেষজ্ঞ ডাক্তার, দর্শনীয় স্থান, ক্লাব ও সংগঠন, সরকারি নোটিস, ই-টেন্ডার এবং লোকাল ট্রেনের সময়সূচি।',
+    'বারুইপুর মহকুমা ও পৌরসভার যাচাইকৃত নাগরিক ডিরেক্টরি: হাসপাতাল, ডাক্তার, স্থান, সংগঠন, সরকারি নোটিস, ই-টেন্ডার ও লোকাল ট্রেনের সময়সূচি।',
   authors: [{ name: 'বারুইপুর অনলাইন তথ্যকোষ ডেস্ক', url: 'https://baruipur.online' }],
   creator: 'বারুইপুর অনলাইন',
   publisher: 'বারুইপুর অনলাইন',
@@ -131,7 +131,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="bn" className={`${notoSansBengali.variable} ${inter.variable}`}>
+    <html lang="bn" className={`${hindSiliguri.variable} ${notoSerifBengali.variable}`}>
       <head>
         <TrackingHead />
         <script
@@ -143,15 +143,17 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(civicOrgSchema) }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-[#F5F7FA] text-[#202938] pb-20 md:pb-0">
+      <body className="min-h-screen flex flex-col bg-[#f6f8f5] text-[#14262e] pb-20 md:pb-0">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-[#142B4A] focus:text-white focus:px-4 focus:py-2.5 focus:rounded-lg focus:font-bold focus:shadow-lg"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-[#0d5c63] focus:text-white focus:px-4 focus:py-2.5 focus:rounded-lg focus:font-bold focus:shadow-lg"
         >
           মূল বিষয়বস্তুতে যান
         </a>
         <Header />
-        <main id="main-content" className="flex-1">{children}</main>
+        <main id="main-content" className="flex-1">
+          {children}
+        </main>
         <Footer />
         <MobileBottomNav />
       </body>

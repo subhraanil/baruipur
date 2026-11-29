@@ -35,9 +35,9 @@ export default function DirectoryCard({
 
   return (
     <Tilt3DCard className="h-full">
-      <article className="bg-white rounded-xl border border-[#E4E7EC] shadow-sm card-3d overflow-hidden flex flex-col h-full">
+      <article className="bg-white rounded-[14px] border border-[#dde5e0] shadow-sm card-3d overflow-hidden flex flex-col h-full">
       {/* 16:9 Image */}
-      <a href={href} className="relative block aspect-video w-full bg-slate-100 overflow-hidden shrink-0">
+      <a href={href} className="relative block aspect-video w-full bg-[#e3f0ee] overflow-hidden shrink-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={safeImage}
@@ -46,8 +46,8 @@ export default function DirectoryCard({
           className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
         />
         {isFeatured && (
-          <span className="absolute top-3 left-3 inline-flex items-center gap-1 bg-amber-500 text-slate-950 font-bold text-[14px] leading-none px-2.5 py-1.5 rounded-lg shadow-sm">
-            <Star className="w-3.5 h-3.5 fill-slate-950" />
+          <span className="absolute top-3 left-3 inline-flex items-center gap-1 bg-[#f2b134] text-[#14262e] font-bold text-[14px] leading-none px-2.5 py-1.5 rounded-lg shadow-sm">
+            <Star className="w-3.5 h-3.5 fill-[#14262e]" />
             Featured
           </span>
         )}
@@ -57,40 +57,40 @@ export default function DirectoryCard({
       <div className="p-4 flex flex-col flex-1 gap-3">
         {/* 3 Chips: Category, Area, Status/Open */}
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 font-medium text-[14px] leading-[1.5]">
+          <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-[#eef2ef] text-[#3e4f56] font-medium text-[14px] leading-[1.5]">
             {categoryLabel}
           </span>
-          <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-blue-50 text-blue-900 font-medium text-[14px] leading-[1.5]">
+          <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-[#e3f0ee] text-[#08393e] font-medium text-[14px] leading-[1.5]">
             {areaLabel}
           </span>
           {statusLabel && (
-            <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-900 font-medium text-[14px] leading-[1.5]">
+            <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-[#eef7ee] text-[#3b7a3d] font-medium text-[14px] leading-[1.5]">
               {statusLabel}
             </span>
           )}
         </div>
 
         {/* Title (max 2 lines) */}
-        <h3 className="text-[19px] sm:text-[22px] font-bold text-[#202938] leading-[1.4] line-clamp-2">
-          <a href={href} className="hover:text-[#245B91] transition-colors">
+        <h3 className="text-[19px] sm:text-[21px] font-bold text-[#14262e] leading-[1.4] line-clamp-2">
+          <a href={href} className="hover:text-[#0d5c63] transition-colors">
             {title}
           </a>
         </h3>
 
         {/* 120-140 char plain-text excerpt */}
         {cleanExcerpt && (
-          <p className="text-[#475467] text-[16px] leading-[1.65] line-clamp-3 flex-1">
+          <p className="text-[#5b6b72] text-[15.5px] leading-[1.65] line-clamp-3 flex-1">
             {cleanExcerpt}
           </p>
         )}
 
         {/* Action Buttons (>= 44px tap targets) */}
-        <div className="pt-2 mt-auto border-t border-[#E4E7EC] flex flex-wrap items-center gap-2">
+        <div className="pt-2 mt-auto border-t border-[#dde5e0] flex flex-wrap items-center gap-2">
           {safeTel && displayPhone && (
             <a
               href={safeTel}
               title={`কল করুন: ${displayPhone}`}
-              className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-lg bg-white border border-[#142B4A] text-[#142B4A] hover:bg-[#F5F7FA] font-semibold text-[16px] leading-[1.3] transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-lg bg-white border border-[#0d5c63] text-[#0d5c63] hover:bg-[#e3f0ee] font-semibold text-[15px] leading-[1.3] transition-colors"
             >
               <Phone className="w-4 h-4 shrink-0" />
               <span>কল করুন</span>
@@ -101,7 +101,7 @@ export default function DirectoryCard({
               href={mapUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-lg bg-white border border-[#E4E7EC] hover:border-[#142B4A] text-[#202938] font-semibold text-[16px] leading-[1.3] transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-lg bg-white border border-[#dde5e0] hover:border-[#0d5c63] text-[#14262e] font-semibold text-[15px] leading-[1.3] transition-colors"
             >
               <MapPin className="w-4 h-4 shrink-0" />
               <span>ম্যাপে দেখুন</span>
@@ -109,7 +109,7 @@ export default function DirectoryCard({
           )}
           <a
             href={href}
-            className="inline-flex items-center justify-center gap-1 min-h-[44px] px-4 py-2 rounded-lg bg-[#142B4A] hover:bg-[#245B91] text-white font-semibold text-[16px] leading-[1.3] ml-auto transition-colors"
+            className="inline-flex items-center justify-center gap-1 min-h-[44px] px-4 py-2 rounded-lg bg-[#0d5c63] hover:bg-[#08393e] text-white font-semibold text-[15px] leading-[1.3] ml-auto transition-colors"
           >
             <span>বিস্তারিত</span>
             <ArrowUpRight className="w-4 h-4 shrink-0" />

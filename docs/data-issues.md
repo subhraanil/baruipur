@@ -1,6 +1,6 @@
 # Data Issues Report (`scripts/data-lint.js`)
 
-Generated: 2026-11-29T12:41:35.303Z
+Generated: 2026-11-29T12:58:46.555Z
 
 ## Computed Inventory Counts
 - Places: **35**

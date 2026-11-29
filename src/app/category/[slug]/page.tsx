@@ -167,9 +167,9 @@ export default function CategoryPage({ params }: CategoryPageProps) {
       </nav>
 
       {/* Category Hero Banner */}
-      <div className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[14px] bg-[#F28C28] text-slate-950 px-3 py-1 rounded-md font-bold inline-block">
+          <span className="text-[14px] bg-[#f2b134] text-slate-950 px-3 py-1 rounded-md font-bold inline-block">
             সিটিজেন গাইড ও তথ্যকোষ
           </span>
           <h1 className="text-[30px] sm:text-[42px] font-bold mt-3 leading-[1.3]">

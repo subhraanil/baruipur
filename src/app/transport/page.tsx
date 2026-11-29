@@ -88,15 +88,15 @@ export default function TransportPage() {
 
   return (
     <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-10">
-      <nav className="flex items-center gap-1.5 text-[14px] text-[#667085] mb-6">
-        <a href="/" className="hover:text-[#245B91] font-medium">প্রচ্ছদ</a>
+      <nav className="flex items-center gap-1.5 text-[14px] text-[#5b6b72] mb-6">
+        <a href="/" className="hover:text-[#0d5c63] font-medium">প্রচ্ছদ</a>
         <ChevronRight className="w-4 h-4 text-slate-400" />
-        <span className="text-[#142B4A] font-bold">পরিবহন ও ট্রেন সময়সূচি</span>
+        <span className="text-[#0d5c63] font-bold">পরিবহন ও ট্রেন সময়সূচি</span>
       </nav>
 
       {/* Hero Header */}
-      <div className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm">
-        <div className="inline-flex items-center gap-2 bg-[#F28C28] text-slate-950 text-[14px] font-bold px-3 py-1 rounded-md mb-4">
+      <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 mb-8 shadow-sm">
+        <div className="inline-flex items-center gap-2 bg-[#f2b134] text-slate-950 text-[14px] font-bold px-3 py-1 rounded-md mb-4">
           <TrainTrack className="w-4 h-4" />
           নিত্যযাত্রী ও পরিবহন নির্দেশিকা
         </div>

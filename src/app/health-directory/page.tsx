@@ -92,19 +92,19 @@ export default function HealthcareDirectoryPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
       />
 
-      <div className="bg-[#F5F7FA] min-h-screen py-8 sm:py-10">
+      <div className="bg-[#f6f8f5] min-h-screen py-8 sm:py-10">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
           {/* Breadcrumbs */}
-          <nav className="flex items-center space-x-2 text-[14px] font-medium text-[#667085] mb-6 overflow-x-auto whitespace-nowrap">
-            <Link href="/" className="hover:text-[#245B91] transition">প্রচ্ছদ</Link>
+          <nav className="flex items-center space-x-2 text-[14px] font-medium text-[#5b6b72] mb-6 overflow-x-auto whitespace-nowrap">
+            <Link href="/" className="hover:text-[#0d5c63] transition">প্রচ্ছদ</Link>
             <ChevronRight className="w-4 h-4 text-slate-400" />
-            <span className="text-[#142B4A] font-bold">স্বাস্থ্য ও ডাক্তার চেম্বার ডিরেক্টরি</span>
+            <span className="text-[#0d5c63] font-bold">স্বাস্থ্য ও ডাক্তার চেম্বার ডিরেক্টরি</span>
           </nav>
 
           {/* Hero Banner */}
-          <div className="bg-[#142B4A] rounded-2xl p-6 sm:p-10 text-white shadow-sm mb-8 relative overflow-hidden">
+          <div className="bg-[#0d5c63] rounded-2xl p-6 sm:p-10 text-white shadow-sm mb-8 relative overflow-hidden">
             <div className="relative z-10 max-w-3xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#F28C28] text-slate-950 text-[14px] font-bold mb-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#f2b134] text-slate-950 text-[14px] font-bold mb-4">
                 <HeartHandshake className="w-4 h-4" />
                 <span>বারুইপুর স্বাস্থ্য ডিরেক্টরি • সর্বশেষ যাচাই: ২৬ নভেম্বর ২০২৬</span>
               </div>
@@ -118,22 +118,22 @@ export default function HealthcareDirectoryPage() {
               </p>
 
               {/* Quick Summary Badges */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-[#202938] font-bold">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-[#14262e] font-bold">
                 <div className="bg-white rounded-xl p-3 text-center">
-                  <div className="text-[24px] font-bold text-[#142B4A]">{facilities.length} টি</div>
-                  <div className="text-[14px] text-[#667085] font-medium mt-0.5">স্বাস্থ্যকেন্দ্র ও চেম্বার</div>
+                  <div className="text-[24px] font-bold text-[#0d5c63]">{facilities.length} টি</div>
+                  <div className="text-[14px] text-[#5b6b72] font-medium mt-0.5">স্বাস্থ্যকেন্দ্র ও চেম্বার</div>
                 </div>
                 <div className="bg-white rounded-xl p-3 text-center">
-                  <div className="text-[24px] font-bold text-[#245B91]">{totalDoctors}+ জন</div>
-                  <div className="text-[14px] text-[#667085] font-medium mt-0.5">বিশেষজ্ঞ ডাক্তার</div>
+                  <div className="text-[24px] font-bold text-[#0d5c63]">{totalDoctors}+ জন</div>
+                  <div className="text-[14px] text-[#5b6b72] font-medium mt-0.5">বিশেষজ্ঞ ডাক্তার</div>
                 </div>
                 <div className="bg-white rounded-xl p-3 text-center">
-                  <div className="text-[24px] font-bold text-[#23845B]">১৬+ টি</div>
-                  <div className="text-[14px] text-[#667085] font-medium mt-0.5">চিকিৎসা বিভাগ</div>
+                  <div className="text-[24px] font-bold text-[#3b7a3d]">১৬+ টি</div>
+                  <div className="text-[14px] text-[#5b6b72] font-medium mt-0.5">চিকিৎসা বিভাগ</div>
                 </div>
                 <div className="bg-white rounded-xl p-3 text-center">
-                  <div className="text-[24px] font-bold text-[#D93636]">২৪x৭</div>
-                  <div className="text-[14px] text-[#667085] font-medium mt-0.5">জরুরি ও ট্রমা সহায়তা</div>
+                  <div className="text-[24px] font-bold text-[#d6455d]">২৪x৭</div>
+                  <div className="text-[14px] text-[#5b6b72] font-medium mt-0.5">জরুরি ও ট্রমা সহায়তা</div>
                 </div>
               </div>
             </div>

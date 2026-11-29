@@ -82,15 +82,15 @@ export default function ArticlesClient({ articles }: ArticlesClientProps) {
   return (
     <div className="space-y-6">
       {/* Search & Topic Filter Toolbar */}
-      <div className="bg-white rounded-2xl border border-[#E4E7EC] p-4 sm:p-6 shadow-sm space-y-4">
+      <div className="bg-white rounded-2xl border border-[#dde5e0] p-4 sm:p-6 shadow-sm space-y-4">
         <div className="relative">
-          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#667085]" />
+          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#5b6b72]" />
           <input
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="বারুইপুর বিষয়ক আর্টিকেল, গাইড বা ব্লগ খুঁজুন (যেমন: পেয়ারা, রাসমেলা, স্কুল, খাবার)..."
-            className="w-full min-h-[48px] pl-12 pr-4 py-2.5 rounded-xl border border-[#E4E7EC] bg-[#F5F7FA] focus:bg-white focus:border-[#245B91] focus:outline-none text-[17px] text-[#202938]"
+            className="w-full min-h-[48px] pl-12 pr-4 py-2.5 rounded-xl border border-[#dde5e0] bg-[#f6f8f5] focus:bg-white focus:border-[#0d5c63] focus:outline-none text-[17px] text-[#14262e]"
           />
         </div>
 
@@ -102,8 +102,8 @@ export default function ArticlesClient({ articles }: ArticlesClientProps) {
               onClick={() => setSelectedTopic(t.key)}
               className={`min-h-[44px] px-4 py-2 rounded-lg text-[15px] font-semibold transition-colors ${
                 selectedTopic === t.key
-                  ? 'bg-[#142B4A] text-white'
-                  : 'bg-[#F5F7FA] text-[#202938] hover:bg-[#E4E7EC]'
+                  ? 'bg-[#0d5c63] text-white'
+                  : 'bg-[#f6f8f5] text-[#14262e] hover:bg-[#dde5e0]'
               }`}
             >
               {t.label}
@@ -113,18 +113,18 @@ export default function ArticlesClient({ articles }: ArticlesClientProps) {
       </div>
 
       {/* Computed Count */}
-      <div className="flex items-center justify-between text-[16px] font-medium text-[#475467]">
+      <div className="flex items-center justify-between text-[16px] font-medium text-[#5b6b72]">
         <span>
-          মোট <strong className="text-[#142B4A]">{toBengaliDigits(filtered.length)}টি</strong> আর্টিকেল ও ব্লগ
+          মোট <strong className="text-[#0d5c63]">{toBengaliDigits(filtered.length)}টি</strong> আর্টিকেল ও ব্লগ
         </span>
       </div>
 
       {/* Articles Grid */}
       {filtered.length === 0 ? (
-        <div className="bg-white rounded-2xl border border-[#E4E7EC] p-10 text-center space-y-3">
-          <BookOpen className="w-10 h-10 text-[#667085] mx-auto" />
-          <p className="text-[18px] font-bold text-[#142B4A]">কোনো আর্টিকেল পাওয়া যায়নি</p>
-          <p className="text-[16px] text-[#667085]">অন্য কোনো বিষয় বা শব্দ দিয়ে খুঁজে দেখুন।</p>
+        <div className="bg-white rounded-2xl border border-[#dde5e0] p-10 text-center space-y-3">
+          <BookOpen className="w-10 h-10 text-[#5b6b72] mx-auto" />
+          <p className="text-[18px] font-bold text-[#0d5c63]">কোনো আর্টিকেল পাওয়া যায়নি</p>
+          <p className="text-[16px] text-[#5b6b72]">অন্য কোনো বিষয় বা শব্দ দিয়ে খুঁজে দেখুন।</p>
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -141,7 +141,7 @@ export default function ArticlesClient({ articles }: ArticlesClientProps) {
 
             return (
               <Tilt3DCard key={art.id} className="h-full">
-                <article className="bg-white rounded-xl border border-[#E4E7EC] shadow-sm card-3d overflow-hidden flex flex-col h-full">
+                <article className="bg-white rounded-xl border border-[#dde5e0] shadow-sm card-3d overflow-hidden flex flex-col h-full">
                   <a href={href} className="block aspect-video w-full bg-slate-100 overflow-hidden shrink-0">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
@@ -154,35 +154,35 @@ export default function ArticlesClient({ articles }: ArticlesClientProps) {
 
                   <div className="p-5 flex flex-col flex-1 gap-3">
                     <div className="flex flex-wrap items-center gap-2 text-[14px]">
-                      <span className="px-2.5 py-0.5 rounded-md bg-[#F5F7FA] text-[#142B4A] font-semibold">
+                      <span className="px-2.5 py-0.5 rounded-md bg-[#f6f8f5] text-[#0d5c63] font-semibold">
                         {getTopicLabelBn(art.category, art.categoryNameBn)}
                       </span>
-                      <span className="inline-flex items-center gap-1 text-[#667085]">
+                      <span className="inline-flex items-center gap-1 text-[#5b6b72]">
                         <Clock className="w-3.5 h-3.5" />
                         {toBengaliDigits(readMins)} মিনিট
                       </span>
                     </div>
 
-                    <h2 className="text-[19px] sm:text-[21px] font-bold text-[#202938] leading-[1.4] line-clamp-2">
-                      <a href={href} className="hover:text-[#245B91] transition-colors">
+                    <h2 className="text-[19px] sm:text-[21px] font-bold text-[#14262e] leading-[1.4] line-clamp-2">
+                      <a href={href} className="hover:text-[#0d5c63] transition-colors">
                         {art.title}
                       </a>
                     </h2>
 
                     {excerpt && (
-                      <p className="text-[16px] text-[#475467] leading-[1.65] line-clamp-3 flex-1">
+                      <p className="text-[16px] text-[#5b6b72] leading-[1.65] line-clamp-3 flex-1">
                         {excerpt}
                       </p>
                     )}
 
-                    <div className="pt-3 mt-auto border-t border-[#E4E7EC] flex items-center justify-between gap-2 text-[14px] text-[#667085]">
+                    <div className="pt-3 mt-auto border-t border-[#dde5e0] flex items-center justify-between gap-2 text-[14px] text-[#5b6b72]">
                       <span className="inline-flex items-center gap-1 truncate">
                         <Calendar className="w-3.5 h-3.5 shrink-0" />
                         <span>{dateStr}</span>
                       </span>
                       <a
                         href={href}
-                        className="inline-flex items-center gap-1 min-h-[44px] px-3.5 py-2 rounded-lg bg-[#142B4A] hover:bg-[#245B91] text-white font-semibold text-[15px] transition-colors shrink-0"
+                        className="inline-flex items-center gap-1 min-h-[44px] px-3.5 py-2 rounded-lg bg-[#0d5c63] hover:bg-[#0d5c63] text-white font-semibold text-[15px] transition-colors shrink-0"
                       >
                         <span>পড়ুন</span>
                         <ArrowUpRight className="w-4 h-4" />

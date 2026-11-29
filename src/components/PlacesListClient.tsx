@@ -239,7 +239,7 @@ export default function PlacesListClient({ places }: PlacesListClientProps) {
             return (
               <article 
                 key={place.slug}
-                className="bg-white rounded-2xl border border-[#E4E7EC] hover:border-[#245B91] shadow-sm card-3d flex flex-col overflow-hidden group"
+                className="bg-white rounded-2xl border border-[#dde5e0] hover:border-[#0d5c63] shadow-sm card-3d flex flex-col overflow-hidden group"
               >
                 {/* Cover Image Thumbnail */}
                 {coverImg && (

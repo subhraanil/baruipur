@@ -268,18 +268,18 @@ export default function PlaceDetailPage({ params }: PlacePageProps) {
       </nav>
 
       {/* Hero Header with optional Cover Image Background */}
-      <div className="relative rounded-2xl overflow-hidden mb-8 shadow-sm border border-[#1f3d66] bg-[#142B4A]">
+      <div className="relative rounded-2xl overflow-hidden mb-8 shadow-sm border border-[#08393e] bg-[#0d5c63]">
         {primaryImage && (
           <div 
             className="absolute inset-0 bg-cover bg-center opacity-25 filter blur-xs scale-105 transition-transform duration-700"
             style={{ backgroundImage: `url(${primaryImage})` }}
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#142B4A] via-[#142B4A]/85 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0d5c63] via-[#0d5c63]/85 to-transparent" />
 
         <div className="relative z-10 p-6 sm:p-10 text-white">
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <span className="bg-[#F28C28] text-slate-950 text-[14px] font-bold px-3 py-1 rounded-md flex items-center gap-1">
+            <span className="bg-[#f2b134] text-slate-950 text-[14px] font-bold px-3 py-1 rounded-md flex items-center gap-1">
               <Sparkles className="w-4 h-4" />
               বারুইপুর পরিচিতি ও গাইড
             </span>

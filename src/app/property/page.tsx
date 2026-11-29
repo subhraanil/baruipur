@@ -26,11 +26,11 @@ export default function PropertyPage() {
   const locations = getPropertyLocations();
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] py-8 px-4 sm:px-6">
+    <div className="min-h-screen bg-[#f6f8f5] py-8 px-4 sm:px-6">
       <div className="max-w-[1200px] mx-auto space-y-6">
         {/* Page Hero Header */}
-        <div className="bg-[#142B4A] text-white rounded-2xl p-6 sm:p-10 shadow-sm space-y-4">
-          <div className="inline-flex items-center gap-2 bg-[#F28C28] text-slate-950 px-3.5 py-1 rounded-md text-[14px] font-bold">
+        <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 shadow-sm space-y-4">
+          <div className="inline-flex items-center gap-2 bg-[#f2b134] text-slate-950 px-3.5 py-1 rounded-md text-[14px] font-bold">
             <Home className="w-4 h-4" />
             <span>বারুইপুর প্রপার্টি ও ব্যাংক নিলাম ডিরেক্টরি ২০২৬</span>
           </div>
@@ -43,7 +43,7 @@ export default function PropertyPage() {
             বারুইপুর বাইপাস, স্টেশন রোড, কল্যাণপুর ও পদ্মপুকুর অঞ্চলের নতুন ফ্ল্যাট, বাস্তু জমি, রিসেল বাড়ি এবং ব্যাংক নিলাম প্রপার্টির (Bank Auction / SARFAESI) যাচাইকৃত ডিরেক্টরি।
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-3 text-[14px] text-slate-300 border-t border-[#1f3d66]">
+          <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-3 text-[14px] text-slate-300 border-t border-[#08393e]">
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
               <span>যাচাইকৃত খতিয়ান ও লিগ্যাল সার্চিং</span>
@@ -59,12 +59,12 @@ export default function PropertyPage() {
         </div>
 
         {/* Official SARFAESI Bank Auction Guide Banner */}
-        <div className="bg-white rounded-2xl border border-[#E4E7EC] p-5 sm:p-6 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="bg-white rounded-2xl border border-[#dde5e0] p-5 sm:p-6 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="space-y-1.5 max-w-3xl">
-            <h2 className="text-[20px] sm:text-[24px] font-bold text-[#142B4A]">
+            <h2 className="text-[20px] sm:text-[24px] font-bold text-[#0d5c63]">
               ব্যাংক নিলাম প্রপার্টি (SARFAESI E-Auction) কেনার আগে জরুরি তথ্য
             </h2>
-            <p className="text-[16px] text-[#475467] leading-[1.65]">
+            <p className="text-[16px] text-[#5b6b72] leading-[1.65]">
               SBI, PNB, Bank of Baroda ও Canara Bank-এর বারুইপুর নিলাম সম্পত্তিতে অংশ নিতে <strong>১. Sale Notice</strong> যাচাই করুন, <strong>২. Physical vs Symbolic Possession</strong> দেখুন, এবং <strong>১০% EMD</strong> জমা দিন অফিশিয়াল পোর্টালে।
             </p>
           </div>
@@ -72,7 +72,7 @@ export default function PropertyPage() {
             href="https://ibapi.in/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-xl bg-[#142B4A] hover:bg-[#245B91] text-white font-bold text-[16px] shrink-0 transition-colors"
+            className="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-xl bg-[#0d5c63] hover:bg-[#0d5c63] text-white font-bold text-[16px] shrink-0 transition-colors"
           >
             অফিশিয়াল IBAPI পোর্টাল
           </a>

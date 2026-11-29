@@ -276,7 +276,7 @@ export default function PropertyClient({ initialProperties, categories, location
                     {formatPhoneForTel(property.contactPhone) && (
                       <a
                         href={formatPhoneForTel(property.contactPhone)!}
-                        className="bg-[#23845B] hover:bg-[#1b6b49] text-white p-2.5 rounded-xl transition min-h-[44px] min-w-[44px] inline-flex items-center justify-center"
+                        className="bg-[#3b7a3d] hover:bg-[#1b6b49] text-white p-2.5 rounded-xl transition min-h-[44px] min-w-[44px] inline-flex items-center justify-center"
                         title="সরাসরি কল করুন"
                       >
                         <PhoneCall className="w-4 h-4" />
@@ -413,7 +413,7 @@ export default function PropertyClient({ initialProperties, categories, location
                     {formatPhoneForTel(activeModalProperty.contactPhone) && (
                       <a
                         href={formatPhoneForTel(activeModalProperty.contactPhone)!}
-                        className="bg-[#142B4A] hover:bg-[#245B91] text-white px-4 py-2.5 rounded-xl text-[14px] font-bold flex items-center gap-1.5 min-h-[44px]"
+                        className="bg-[#0d5c63] hover:bg-[#0d5c63] text-white px-4 py-2.5 rounded-xl text-[14px] font-bold flex items-center gap-1.5 min-h-[44px]"
                       >
                         <PhoneCall className="w-4 h-4" />
                         <span>সরাসরি কল</span>

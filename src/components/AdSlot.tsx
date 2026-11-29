@@ -16,9 +16,9 @@ export default function AdSlot({ variant = 'leaderboard', slotId = 'auto', class
     <aside
       aria-label="বিজ্ঞাপন"
       data-ad-slot={slotId}
-      className={`w-full max-w-[1200px] mx-auto my-6 rounded-xl border border-[#E4E7EC] bg-slate-50 flex items-center justify-center overflow-hidden ${heightClass} ${className}`}
+      className={`w-full max-w-[1180px] mx-auto my-4 rounded-xl border border-[#dde5e0] bg-white/70 flex items-center justify-center overflow-hidden ${heightClass} ${className}`}
     >
-      <span className="text-[14px] text-[#667085] font-medium select-none">
+      <span className="text-[14px] text-[#5b6b72] font-medium select-none">
         বিজ্ঞাপন
       </span>
     </aside>

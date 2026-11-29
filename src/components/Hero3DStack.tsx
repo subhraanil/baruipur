@@ -23,12 +23,12 @@ export default function Hero3DStack({
         {/* Layer 1: Emergency & Hospital Card */}
         <a
           href="/health-directory/baruipur-subdivisional-hospital"
-          className="block rounded-2xl bg-[#142B4A] text-white p-4 shadow-xl border border-[#245B91] transform hover:translate-x-1 transition-transform"
+          className="block rounded-2xl bg-[#0d5c63] text-white p-4 shadow-xl border border-[#0d5c63] transform hover:translate-x-1 transition-transform"
           style={{ transform: 'translateZ(36px)' }}
         >
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#D93636] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#d6455d] flex items-center justify-center shrink-0">
                 <Hospital className="w-5 h-5 text-white" />
               </div>
               <div>
@@ -47,44 +47,44 @@ export default function Hero3DStack({
         {/* Layer 2: Tenders & Bank Auctions */}
         <a
           href="/property?category=bank_auction"
-          className="block rounded-2xl bg-white text-[#202938] p-4 shadow-lg border border-[#E4E7EC] transform hover:translate-x-1 transition-transform ml-4"
+          className="block rounded-2xl bg-white text-[#14262e] p-4 shadow-lg border border-[#dde5e0] transform hover:translate-x-1 transition-transform ml-4"
           style={{ transform: 'translateZ(20px)' }}
         >
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#F28C28]/20 text-[#b45309] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#f2b134]/20 text-[#b45309] flex items-center justify-center shrink-0">
                 <Landmark className="w-5 h-5" />
               </div>
               <div>
-                <span className="text-[14px] text-[#667085] font-medium block">ব্যাংক নিলাম ও ই-টেন্ডার</span>
-                <p className="text-[16px] font-bold text-[#142B4A]">
+                <span className="text-[14px] text-[#5b6b72] font-medium block">ব্যাংক নিলাম ও ই-টেন্ডার</span>
+                <p className="text-[16px] font-bold text-[#0d5c63]">
                   {toBengaliDigits(bankAuctionsCount)}টি ব্যাংক নিলাম • {toBengaliDigits(activeTendersCount)}টি টেন্ডার
                 </p>
               </div>
             </div>
-            <ArrowRight className="w-4 h-4 text-[#245B91] shrink-0" />
+            <ArrowRight className="w-4 h-4 text-[#0d5c63] shrink-0" />
           </div>
         </a>
 
         {/* Layer 3: Local Trains & Places */}
         <a
           href="/transport"
-          className="block rounded-2xl bg-[#F5F7FA] text-[#202938] p-4 shadow-md border border-[#E4E7EC] transform hover:translate-x-1 transition-transform ml-8"
+          className="block rounded-2xl bg-[#f6f8f5] text-[#14262e] p-4 shadow-md border border-[#dde5e0] transform hover:translate-x-1 transition-transform ml-8"
           style={{ transform: 'translateZ(8px)' }}
         >
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#245B91]/15 text-[#245B91] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#0d5c63]/15 text-[#0d5c63] flex items-center justify-center shrink-0">
                 <TrainTrack className="w-5 h-5" />
               </div>
               <div>
-                <span className="text-[14px] text-[#667085] font-medium block">শিয়ালদহ দক্ষিণ শাখা</span>
-                <p className="text-[16px] font-bold text-[#142B4A]">
+                <span className="text-[14px] text-[#5b6b72] font-medium block">শিয়ালদহ দক্ষিণ শাখা</span>
+                <p className="text-[16px] font-bold text-[#0d5c63]">
                   লোকাল ট্রেন সময়সূচি ও {toBengaliDigits(placesCount)}টি স্থান
                 </p>
               </div>
             </div>
-            <FileText className="w-4 h-4 text-[#667085] shrink-0" />
+            <FileText className="w-4 h-4 text-[#5b6b72] shrink-0" />
           </div>
         </a>
       </div>
