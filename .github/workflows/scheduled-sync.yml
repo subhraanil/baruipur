@@ -35,7 +35,10 @@ jobs:
       - name: Install Python Dependencies
         run: pip install requests
 
-      - name: Sync & Validate 5 Civic Pillars (Places, Orgs, Health, Notices, Tenders)
+      - name: Crawl Live Civic Notices, E-Tenders & SARFAESI Bank Auction Properties
+        run: node scripts/crawl-live-sources.js
+
+      - name: Sync & Validate 5 Civic Pillars (Places, Orgs, Health, Notices, Tenders, Bank Auctions)
         run: node scripts/sync-civic-portal.js
 
       - name: Regenerate Clean Sitemaps, Feeds & SEO Discovery Assets

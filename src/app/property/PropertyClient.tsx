@@ -99,10 +99,10 @@ export default function PropertyClient({ initialProperties, categories, location
             <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
             <input
               type="text"
-              placeholder="সম্পত্তির ধরন, এলাকা বা বাজেট লিখে খুঁজুন (উদাঃ ২ বিএইচকে, বাস্তু জমি, বাইপাস, নিলাম)..."
+              placeholder="ব্যাংকের নাম, এলাকা বা রিজার্ভ প্রাইজ লিখে খুঁজুন (উদাঃ PNB, Subuddhipur, Kulpi Road)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl py-2.5 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition"
+              className="w-full bg-[#f6f8f5] border border-[#dde5e0] rounded-xl py-2.5 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-[#0d5c63] focus:bg-white transition"
             />
           </div>
 
@@ -110,53 +110,25 @@ export default function PropertyClient({ initialProperties, categories, location
             <select
               value={selectedLocation}
               onChange={(e) => setSelectedLocation(e.target.value)}
-              className="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="bg-[#f6f8f5] border border-[#dde5e0] rounded-xl px-3 py-2.5 text-sm text-[#14262e] focus:outline-none focus:ring-2 focus:ring-[#0d5c63]"
             >
               <option value="all">📍 সমস্ত এলাকা</option>
               {locations.map(loc => (
                 <option key={loc} value={loc}>{loc}</option>
               ))}
             </select>
-
-            <button
-              onClick={() => setShowSubmitModal(true)}
-              className="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-sm whitespace-nowrap ml-auto"
-            >
-              <PlusCircle className="w-4 h-4" />
-              <span>বিনামূল্যে প্রপার্টি বিজ্ঞাপন দিন</span>
-            </button>
           </div>
         </div>
 
-        {/* Category Tabs */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 pt-1 scrollbar-none">
-          {categories.map(cat => {
-            const count = cat.id === 'all' 
-              ? initialProperties.length 
-              : initialProperties.filter(p => p.category === cat.id).length;
-
-            return (
-              <button
-                key={cat.id}
-                onClick={() => setSelectedCategory(cat.id)}
-                className={`px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all flex items-center gap-1.5 ${
-                  selectedCategory === cat.id
-                    ? 'bg-slate-900 text-white shadow-sm'
-                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
-                }`}
-              >
-                {cat.id === 'bank_auction' && <Gavel className="w-3.5 h-3.5 text-amber-400" />}
-                {cat.id === 'land_plot' && <Compass className="w-3.5 h-3.5 text-emerald-400" />}
-                {cat.id === 'new_flat' && <Building className="w-3.5 h-3.5 text-blue-400" />}
-                <span>{cat.name.split(' (')[0]}</span>
-                <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${
-                  selectedCategory === cat.id ? 'bg-slate-700 text-slate-200' : 'bg-slate-200 text-slate-600'
-                }`}>
-                  {count}
-                </span>
-              </button>
-            );
-          })}
+        {/* Bank Auction Category Badge */}
+        <div className="flex items-center gap-2 pt-1">
+          <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-[#0d5c63] text-white shadow-sm">
+            <Gavel className="w-3.5 h-3.5 text-[#f2b134]" />
+            <span>শুধুমাত্র ব্যাংক নিলাম সম্পত্তি (SARFAESI Bank Auction)</span>
+            <span className="text-[11px] px-1.5 py-0.2 rounded-full bg-white/20 text-white">
+              {initialProperties.length}
+            </span>
+          </span>
         </div>
       </div>
 

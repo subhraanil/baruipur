@@ -5,14 +5,14 @@ import PropertyClient from './PropertyClient';
 import { Home, ShieldCheck, MapPin } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'বারুইপুর জমি, ফ্ল্যাট ও সম্পত্তি কেনাবেচা ২০২৬ | Buy & Sale Real Estate Baruipur',
-  description: 'বারুইপুরে নতুন ফ্ল্যাট, বাস্তু জমি, প্লট, পুরোনো বাড়ি রিসেল, বাণিজ্যিক দোকান ও ব্যাংক নিলাম প্রপার্টি (SARFAESI)। সরাসরি মালিক ও বিশ্বস্ত ডেভেলপারের সাথে যোগাযোগের সুযোগ।',
+  title: 'বারুইপুর ব্যাংক নিলাম প্রপার্টি ২০২৬ (SARFAESI) | Bank Auction Properties Baruipur',
+  description: 'বারুইপুরে SBI, PNB, Bank of Baroda, Indian Bank ও Canara Bank-এর যাচাইকৃত SARFAESI ব্যাংক নিলাম সম্পত্তি (জমি, ফ্ল্যাট ও বাণিজ্যিক ভবন)। অফিশিয়াল IBAPI ও রিজার্ভ প্রাইস তথ্য।',
   alternates: {
     canonical: 'https://baruipur.online/property',
   },
   openGraph: {
-    title: 'বারুইপুর জমি, ফ্ল্যাট ও সম্পত্তি কেনাবেচা ডিরেক্টরি | Baruipur Online',
-    description: 'বারুইপুরে নতুন ফ্ল্যাট, আবাসিক বাস্তু জমি, রিসেল বাড়ি এবং ব্যাংক নিলাম প্রপার্টি খুঁজুন বা বিনামূল্যে আপনার সম্পত্তি লিস্ট করুন।',
+    title: 'বারুইপুর ব্যাংক নিলাম প্রপার্টি ডিরেক্টরি (SARFAESI) | Baruipur Online',
+    description: 'বারুইপুরে শুধুমাত্র যাচাইকৃত ব্যাংক নিলাম প্রপার্টি (SARFAESI Bank Auction)—রিজার্ভ প্রাইস, EMD ও অফিশিয়াল IBAPI সূত্র।',
     url: 'https://baruipur.online/property',
     siteName: 'বারুইপুর অনলাইন',
     locale: 'bn_IN',
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
 };
 
 export default function PropertyPage() {
-  const properties = getAllProperties();
-  const categories = getPropertyCategories();
+  const properties = getAllProperties().filter((p) => p.category === 'bank_auction');
+  const categories = getPropertyCategories().filter((c) => c.id === 'bank_auction');
   const locations = getPropertyLocations();
 
   return (
@@ -32,15 +32,15 @@ export default function PropertyPage() {
         <div className="bg-[#0d5c63] text-white rounded-2xl p-6 sm:p-10 shadow-sm space-y-4">
           <div className="inline-flex items-center gap-2 bg-[#f2b134] text-slate-950 px-3.5 py-1 rounded-md text-[14px] font-bold">
             <Home className="w-4 h-4" />
-            <span>বারুইপুর প্রপার্টি ও ব্যাংক নিলাম ডিরেক্টরি ২০২৬</span>
+            <span>বারুইপুর ব্যাংক নিলাম ডিরেক্টরি ২০২৬</span>
           </div>
 
           <h1 className="text-[30px] sm:text-[42px] font-bold leading-[1.3]">
-            বারুইপুর জমি, ফ্ল্যাট ও ব্যাংক নিলাম সম্পত্তি (SARFAESI)
+            বারুইপুর ব্যাংক নিলাম সম্পত্তি (SARFAESI E-Auction)
           </h1>
 
           <p className="text-[18px] sm:text-[19px] text-slate-200 leading-[1.85] max-w-3xl">
-            বারুইপুর বাইপাস, স্টেশন রোড, কল্যাণপুর ও পদ্মপুকুর অঞ্চলের নতুন ফ্ল্যাট, বাস্তু জমি, রিসেল বাড়ি এবং ব্যাংক নিলাম প্রপার্টির (Bank Auction / SARFAESI) যাচাইকৃত ডিরেক্টরি।
+            বারুইপুর পৌরসভা ও ব্লক এলাকার শুধুমাত্র সরকারি ও রাষ্ট্রায়ত্ত ব্যাংকের (SBI, PNB, Bank of Baroda, Indian Bank, Canara Bank) যাচাইকৃত SARFAESI ই-নিলাম প্রপার্টির তালিকা।
           </p>
 
           <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-3 text-[14px] text-slate-300 border-t border-[#08393e]">
