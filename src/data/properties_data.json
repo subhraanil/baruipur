@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "২০২৬-১১-১৮",
+  "lastUpdated": "2026-11-29T13:05:26.155Z",
   "categories": [
     {
       "id": "all",
@@ -39,6 +39,145 @@
     "ফুলতলা মোড়"
   ],
   "properties": [
+    {
+      "id": "prop-brp-20261129-bob-subuddhipur",
+      "title": "ব্যাংক অফ বরোদা (Bank of Baroda) ই-নিলাম: সুবুদ্ধিপুর, বারুইপুরে আবাসিক ফ্ল্যাট",
+      "titleEn": "Bank of Baroda SARFAESI E-Auction: Residential Flat at Subuddhipur, Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "সুবুদ্ধিপুর, বারুইপুর, দক্ষিণ ২৪ পরগনা - 700144",
+      "locationArea": "Subuddhipur",
+      "price": "রিজার্ভ প্রাইজ: ₹২৮.১৭ লক্ষ (SARFAESI ই-নিলাম)",
+      "priceNum": 2817000,
+      "priceUnit": "total",
+      "configuration": "Residential Flat (SARFAESI Auction)",
+      "areaSqFt": "অফিশিয়াল সেল নোটিস দ্রষ্টব্য",
+      "facing": "দক্ষিণ-পূর্বমুখী",
+      "floorInfo": "আবাসিক অ্যাপার্টমেন্ট",
+      "possessionStatus": "ব্যাংক SARFAESI পজেশন (Baanknet / eAuctionHunt ভেরিফায়েড)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "Bank of Baroda অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "১০% EMD (₹২,৮১,৭০০) সহ অনলাইন বিডিং",
+      "amenities": [
+        "বারুইপুর রেল স্টেশনের সন্নিকটে সুবুদ্ধিপুর",
+        "রিজার্ভ প্রাইজ: ₹২৮,১৭,০০০ | EMD: ₹২,৮১,৭০০",
+        "পাকা রাস্তা ও পৌরসভার পানীয় জল সংযোগ"
+      ],
+      "description": "ব্যাংক অফ বরোদার সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুর সুবুদ্ধিপুর এলাকায় আবাসিক ফ্ল্যাটের ই-নিলাম। রিজার্ভ প্রাইজ ₹২৮.১৭ লক্ষ এবং EMD ₹২,৮১,৭০০।",
+      "imageUrl": "/images/baruipur-property-flat.jpg",
+      "images": [
+        "/images/baruipur-property-flat.jpg"
+      ],
+      "featured": true,
+      "contactPerson": "Bank of Baroda অথরাইজড অফিসার (baanknet.com)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১১-২৯"
+    },
+    {
+      "id": "prop-brp-20261129-indian-kulpi",
+      "title": "ইন্ডিয়ান ব্যাংক (Indian Bank) ই-নিলাম: কুলপি রোড, বারুইপুর পৌরসভা এলাকায় স্বতন্ত্র বাড়ি",
+      "titleEn": "Indian Bank SARFAESI E-Auction: Individual Residential House at Kulpi Road, Baruipur Municipality",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "কুলপি রোড, বারুইপুর পৌরসভা, দক্ষিণ ২৪ পরগনা - 700144",
+      "locationArea": "Kulpi Road",
+      "price": "রিজার্ভ প্রাইজ: ₹৫৩.৭০ লক্ষ (SARFAESI ই-নিলাম)",
+      "priceNum": 5370000,
+      "priceUnit": "total",
+      "configuration": "Independent Residential House",
+      "areaSqFt": "পৌরসভা অনুমোদিত জমিসহ বাড়ি",
+      "facing": "পূর্বমুখী",
+      "floorInfo": "স্বতন্ত্র পাকা বাড়ি",
+      "possessionStatus": "ব্যাংক SARFAESI পজেশন (ibapi.in / eAuctionIndiaHub)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "Indian Bank অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "১০% EMD (₹৫,৩৭,০০০) সহ অনলাইন বিডিং",
+      "amenities": [
+        "কুলপি রোড প্রধান সড়কের কাছে",
+        "রিজার্ভ প্রাইজ: ₹৫৩,৭০,০০০ | EMD: ₹৫,৩৭,০০০",
+        "বারুইপুর পৌরসভা এলাকা"
+      ],
+      "description": "ইন্ডিয়ান ব্যাংকের সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুর পৌরসভার কুলপি রোড এলাকায় স্বতন্ত্র আবাসিক বাড়ির ই-নিলাম। রিজার্ভ প্রাইজ ₹৫৩.৭০ লক্ষ।",
+      "imageUrl": "/images/baruipur-property-resale-house.jpg",
+      "images": [
+        "/images/baruipur-property-resale-house.jpg"
+      ],
+      "featured": true,
+      "contactPerson": "Indian Bank অথরাইজড অফিসার (ibapi.in)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১১-২৯"
+    },
+    {
+      "id": "prop-brp-20261129-canara-panchghara",
+      "title": "কানাড়া ব্যাংক (Canara Bank) ই-নিলাম: পাঁচঘরা, বারুইপুরে বাণিজ্যিক স্পেস ও ফ্ল্যাট",
+      "titleEn": "Canara Bank SARFAESI E-Auction: Commercial Space / Flat at Panchghara, Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "পাঁচঘরা, বারুইপুর, দক্ষিণ ২৪ পরগনা - 700144",
+      "locationArea": "Panchghara",
+      "price": "রিজার্ভ প্রাইজ: ₹১.০৫৭ কোটি (SARFAESI ই-নিলাম)",
+      "priceNum": 10570000,
+      "priceUnit": "total",
+      "configuration": "Commercial Space / Large Flat",
+      "areaSqFt": "বড় বাণিজ্যিক ও আবাসিক ইউনিট",
+      "facing": "প্রধান সড়কমুখী",
+      "floorInfo": "বাণিজ্যিক ও আবাসিক ভবন",
+      "possessionStatus": "ব্যাংক SARFAESI পজেশন (eAuctionsIndia ভেরিফায়েড)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "Canara Bank অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "১০% EMD (₹১০,৫৭,০০০) সহ অনলাইন বিডিং",
+      "amenities": [
+        "পাঁচঘরা প্রধান বাণিজ্যিক অঞ্চল",
+        "রিজার্ভ প্রাইজ: ₹১,০৫,৭০,০০০ | EMD: ₹১০,৫৭,০০০",
+        "ব্যবসা ও শোরুমের জন্য উপযুক্ত"
+      ],
+      "description": "কানাড়া ব্যাংকের অধীনে বারুইপুর পাঁচঘরা এলাকায় বাণিজ্যিক স্পেস ও ফ্ল্যাটের SARFAESI ই-নিলাম। রিজার্ভ প্রাইজ ₹১,০৫,৭০,০০০ এবং EMD ₹১০,৫৭,০০০।",
+      "imageUrl": "/images/baruipur-property-commercial.jpg",
+      "images": [
+        "/images/baruipur-property-commercial.jpg"
+      ],
+      "featured": false,
+      "contactPerson": "Canara Bank অথরাইজড অফিসার (eauctionsindia.com)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১১-২৯"
+    },
+    {
+      "id": "prop-brp-20261129-pnb-betberia",
+      "title": "পাঞ্জাব ন্যাশনাল ব্যাংক (PNB) ই-নিলাম: বারুইপুর-বেতবেড়িয়া এলাকায় জমি ও ভবন",
+      "titleEn": "PNB SARFAESI E-Auction: Land & Building at Baruipur / Betberia",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "বেতবেড়িয়া, বারুইপুর, দক্ষিণ ২৪ পরগনা",
+      "locationArea": "Betberia",
+      "price": "রিজার্ভ প্রাইজ: ₹৩৪.৮৩ লক্ষ (SARFAESI ই-নিলাম)",
+      "priceNum": 3483000,
+      "priceUnit": "total",
+      "configuration": "Land & Building / Office",
+      "areaSqFt": "জমি ও পাকা ভবন",
+      "facing": "দক্ষিণমুখী",
+      "floorInfo": "স্বতন্ত্র প্লট ও নির্মাণ",
+      "possessionStatus": "ব্যাংক SARFAESI পজেশন (FindAuction / IBAPI)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "PNB অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "১০% EMD (₹৩,৪৮,৩০০) সহ অনলাইন বিডিং",
+      "amenities": [
+        "রিজার্ভ প্রাইজ: ₹৩৪,৮৩,০০০ | EMD: ₹৩,৪৮,৩০০",
+        "বারুইপুর-বেতবেড়িয়া সংযোগ সড়ক"
+      ],
+      "description": "পাঞ্জাব ন্যাশনাল ব্যাংকের সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুর ও বেতবেড়িয়া এলাকায় জমি ও ভবনের ই-নিলাম। রিজার্ভ প্রাইজ ₹৩৪.৮৩ লক্ষ।",
+      "imageUrl": "/images/baruipur-property-land.jpg",
+      "images": [
+        "/images/baruipur-property-land.jpg"
+      ],
+      "featured": false,
+      "contactPerson": "PNB অথরাইজড অফিসার (ibapi.in)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১১-২৯"
+    },
     {
       "id": "prop-brp-20261127-pnb-auction-subuddhipur",
       "title": "পাঞ্জাব ন্যাশনাল ব্যাংক (PNB) ই-নিলাম: বারুইপুর সুবুদ্ধিপুর এলাকায় ২.৫ কাঠা জমিসহ একতলা আবাসিক বাড়ি",

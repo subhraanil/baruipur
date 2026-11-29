@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-11-29T13:05:26.152Z",
   "portalUrl": "https://wbtenders.gov.in",
   "authorities": [
     {
@@ -94,6 +94,60 @@
     }
   ],
   "tenders": [
+    {
+      "id": "ten-wbpwd-brp-2026-1129-subdiv-road",
+      "nitNumber": "WBPWD/EE/S24PGSD/e-NIT-34/2026-27",
+      "authorityId": "pwd",
+      "authorityName": "পূর্ত দপ্তর (PWD Baruipur Sub-Division)",
+      "department": "পশ্চিমবঙ্গ পূর্ত দপ্তর (WBPWD)",
+      "title": "বারুইপুর সাব-ডিভিশন PWD-র অধীনে সরকারি ভবন রক্ষণাবেক্ষণ ও সংযোগ সড়কের পিচ মেরামতি ই-টেন্ডার",
+      "titleEn": "WBPWD Baruipur Sub-Division Road Repair & Institutional Building Maintenance e-NIT",
+      "category": "রাস্তা ও ভবন সংস্কার",
+      "location": "বারুইপুর মহকুমা, দক্ষিণ ২৪ পরগনা",
+      "estimatedValue": "₹২৪,৫০,০০০",
+      "emdAmount": "₹৪৯,০০০",
+      "publishDate": "২০২৬-১১-২৯",
+      "closingDate": "২০২৬-১২-২৮",
+      "status": "active",
+      "eligibility": "tenders.wb.gov.in-এ নথিভুক্ত PWD ক্লাস-১ ও ২ ঠিকাদার।",
+      "sourceUrl": "https://tenders.wb.gov.in"
+    },
+    {
+      "id": "ten-wbagr-s24p-2026-1129-sc-jal",
+      "nitNumber": "WBAGR/SC-JAL/NIT(e)-1/26-27",
+      "authorityId": "s24p-district",
+      "authorityName": "দক্ষিণ ২৪ পরগনা কৃষি ও জেলা পরিষদ (s24pgs.gov.in)",
+      "department": "কৃষি বিপণন ও জেলা উন্নয়ন দপ্তর",
+      "title": "কৃষি বিপণন ও গ্রামীণ জলসম্পদ প্রকল্পের (Sl. No. 01 to 20) টু-কভার সিস্টেম ই-প্রকিউরমেন্ট টেন্ডার",
+      "titleEn": "Agricultural Marketing & Rural Infrastructure Two-Cover e-Procurement NIT (Sl. 01 to 20)",
+      "category": "কৃষি ও গ্রামীণ উন্নয়ন",
+      "location": "বারুইপুর ও দক্ষিণ ২৪ পরগনা জেলা",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "দরপত্র নথি অনুযায়ী",
+      "publishDate": "২০২৬-১১-২৯",
+      "closingDate": "২০২৬-১২-২০",
+      "status": "active",
+      "eligibility": "সংশ্লিষ্ট সরকারি তালিকাভুক্ত ঠিকাদার (tenders.wb.gov.in)।",
+      "sourceUrl": "https://s24pgs.gov.in/notice_category/tenders/"
+    },
+    {
+      "id": "ten-nic-s24p-2026-1129-it-infra",
+      "nitNumber": "S24P/NIC-DIO/IT-NIT/2026-27",
+      "authorityId": "s24p-district",
+      "authorityName": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসন ও NIC (s24pgs.gov.in)",
+      "department": "জেলা তথ্য ও প্রযুক্তি দপ্তর (D.I.O, N.I.C)",
+      "title": "জেলা ও মহকুমা প্রশাসনিক দপ্তরের জন্য আইটি নেটওয়ার্কিং ও কম্পিউটিং পরিকাঠামো সরবরাহ ও স্থাপন ই-টেন্ডার",
+      "titleEn": "Supply, Installation, Testing & Commissioning of IT Networking & Computing Infrastructure at D.I.O, N.I.C Office, South 24 Parganas",
+      "category": "আইটি ও ই-গভর্ন্যান্স",
+      "location": "দক্ষিণ ২৪ পরগনা জেলা ও বারুইপুর সদর",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "২% EMD",
+      "publishDate": "২০২৬-১১-২৮",
+      "closingDate": "২০২৬-১২-২২",
+      "status": "active",
+      "eligibility": "তালিকাভুক্ত আইটি সিস্টেম ইন্টিগ্রেটর ও OEM পার্টনার।",
+      "sourceUrl": "https://s24pgs.gov.in/notice_category/tenders/"
+    },
     {
       "id": "ten-pwd-2026-1127-kulpi-road-culvert",
       "nitNumber": "PWD/S24P/BRP/NIT-29/2026-27",
