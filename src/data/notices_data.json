@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:24:10.522Z",
+  "lastUpdated": "2026-11-30T14:05:36.974Z",
   "portalUrl": "https://s24pgs.gov.in",
   "departments": [
     {
@@ -94,6 +94,57 @@
     }
   ],
   "notices": [
+    {
+      "id": "not-bm-20261130-s-obuj-sadhinata-program",
+      "memoNo": "BM-LIVE-2026-11-30",
+      "departmentId": "municipality",
+      "departmentName": "বারুইপুর পৌরসভা (Baruipur Municipality)",
+      "title": "S obuj Sadhinata Program",
+      "titleEn": "S obuj Sadhinata Program",
+      "category": "পৌরসভা বিজ্ঞপ্তি",
+      "publishedDate": "2026-11-30",
+      "publishedDateFormatted": "৩০ নভেম্বর ২০২৬",
+      "isUrgent": false,
+      "summary": "S obuj Sadhinata Program — বারুইপুর পৌরসভার অফিশিয়াল ওয়েবসাইট থেকে সংগৃহীত।",
+      "content": "S obuj Sadhinata Program। বিস্তারিত তথ্য ও নথি বারুইপুর পৌরসভার অফিশিয়াল পোর্টালে উপলব্ধ।",
+      "signatory": "বারুইপুর পৌরসভা",
+      "sourceUrl": "https://www.baruipurmunicipality.org.in/fckeditor/userfiles/file/New%20Doc%2008-07-2026%2016_20.pdf",
+      "sourceName": "baruipurmunicipality.org.in"
+    },
+    {
+      "id": "not-bm-20261130-recruitment-notice",
+      "memoNo": "BM-LIVE-2026-11-30",
+      "departmentId": "municipality",
+      "departmentName": "বারুইপুর পৌরসভা (Baruipur Municipality)",
+      "title": "Recruitment Notice",
+      "titleEn": "Recruitment Notice",
+      "category": "পৌরসভা বিজ্ঞপ্তি",
+      "publishedDate": "2026-11-30",
+      "publishedDateFormatted": "৩০ নভেম্বর ২০২৬",
+      "isUrgent": false,
+      "summary": "Recruitment Notice — বারুইপুর পৌরসভার অফিশিয়াল ওয়েবসাইট থেকে সংগৃহীত।",
+      "content": "Recruitment Notice। বিস্তারিত তথ্য ও নথি বারুইপুর পৌরসভার অফিশিয়াল পোর্টালে উপলব্ধ।",
+      "signatory": "বারুইপুর পৌরসভা",
+      "sourceUrl": "https://www.baruipurmunicipality.org.in/fckeditor/userfiles/file/IMG_0001.pdf",
+      "sourceName": "baruipurmunicipality.org.in"
+    },
+    {
+      "id": "not-bm-20261130-documents-require-for-online-mutation",
+      "memoNo": "BM-LIVE-2026-11-30",
+      "departmentId": "municipality",
+      "departmentName": "বারুইপুর পৌরসভা (Baruipur Municipality)",
+      "title": "Documents Require for online Mutation",
+      "titleEn": "Documents Require for online Mutation",
+      "category": "পৌরসভা বিজ্ঞপ্তি",
+      "publishedDate": "2026-11-30",
+      "publishedDateFormatted": "৩০ নভেম্বর ২০২৬",
+      "isUrgent": false,
+      "summary": "Documents Require for online Mutation — বারুইপুর পৌরসভার অফিশিয়াল ওয়েবসাইট থেকে সংগৃহীত।",
+      "content": "Documents Require for online Mutation। বিস্তারিত তথ্য ও নথি বারুইপুর পৌরসভার অফিশিয়াল পোর্টালে উপলব্ধ।",
+      "signatory": "বারুইপুর পৌরসভা",
+      "sourceUrl": "https://www.baruipurmunicipality.org.in/fckeditor/userfiles/file/Mutation_doc.pdf",
+      "sourceName": "baruipurmunicipality.org.in"
+    },
     {
       "id": "not-s24p-20261125-asha-recruitment-notice-issued-by-canning-ii-dev",
       "memoNo": "s24pgs.gov.in (2026-11-25)",
