@@ -53,7 +53,7 @@ export default function NoticesPage() {
             </span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-4 h-4 text-amber-300" />
-              <span>সর্বশেষ যাচাই: ২৬ নভেম্বর ২০২৬</span>
+              <span>সর্বশেষ আপডেট: {notices[0]?.publishedDateFormatted || '১ ডিসেম্বর ২০২৬'}</span>
             </span>
           </div>
         </div>

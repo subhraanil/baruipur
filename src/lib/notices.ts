@@ -34,7 +34,7 @@ export function getAllNotices(): Notice[] {
 
 export function getActiveNotices(): Notice[] {
   return getAllNotices()
-    .filter(n => n.status === 'active')
+    .filter(n => n.status !== 'archived')
     .sort((a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime());
 }
 

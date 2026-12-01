@@ -51,7 +51,7 @@ export default function TendersPage() {
               <Building2 className="w-4 h-4 text-sky-300" />
               <span>{authorities.length}টি সরকারি প্রশাসনিক কর্তৃপক্ষ</span>
             </span>
-            <span>উৎস: wbtenders.gov.in • সর্বশেষ যাচাই: ২৬ নভেম্বর ২০২৬</span>
+            <span>উৎস: tenders.wb.gov.in • সর্বশেষ আপডেট: {tenders[0]?.publishDate || '২০২৬-১২-০১'}</span>
           </div>
         </div>
 

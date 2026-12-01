@@ -53,7 +53,7 @@ export default function PropertyPage() {
               <span>বারুইপুর পৌরসভা ও ব্লক এলাকা</span>
             </span>
             <span className="text-amber-300 font-semibold">
-              সর্বশেষ যাচাই: ২৬ নভেম্বর ২০২৬
+              সর্বশেষ আপডেট: {properties[0]?.publishedAt || '২০২৬-১২-০১'}
             </span>
           </div>
         </div>
