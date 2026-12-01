@@ -108,20 +108,28 @@ async function crawlS24PgsNotices() {
         ? `${dateMatch[3]}-${dateMatch[2]}-${dateMatch[1]}`
         : new Date().toISOString().slice(0, 10);
 
-      // Filter for Baruipur or district-wide notices
+      // Filter for Baruipur or district-wide notices (exclude other blocks like Canning/Gosaba/Basanti)
       const lower = titleText.toLowerCase();
+      const isOtherBlock =
+        lower.includes('canning') ||
+        lower.includes('gosaba') ||
+        lower.includes('basanti') ||
+        lower.includes('kakdwip') ||
+        lower.includes('sagar') ||
+        lower.includes('patharpratima');
       const isRelevant =
-        lower.includes('baruipur') ||
-        lower.includes('south 24') ||
-        lower.includes('s24p') ||
-        lower.includes('asha') ||
-        lower.includes('gangasagar') ||
-        lower.includes('rti') ||
-        lower.includes('cmoh') ||
-        lower.includes('wbagr') ||
-        lower.includes('zilla parishad');
+        !isOtherBlock &&
+        (lower.includes('baruipur') ||
+          lower.includes('gangasagar') ||
+          lower.includes('rti') ||
+          lower.includes('cmoh') ||
+          lower.includes('wbagr') ||
+          lower.includes('zilla parishad') ||
+          lower.includes('n.i.c'));
 
       if (!isRelevant) continue;
+
+      const cleanTitle = titleText.replace(/&#038;/g, '&').replace(/&amp;/g, '&');
 
       if (src.cat === 'দরপত্র ও টেন্ডার') {
         foundTenders.push({

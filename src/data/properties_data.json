@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T13:09:59.980Z",
+  "lastUpdated": "2026-12-01T06:21:59.161Z",
   "categories": [
     {
       "id": "bank_auction",
@@ -19,6 +19,41 @@
     "ফুলতলা মোড়"
   ],
   "properties": [
+    {
+      "id": "prop-brp-20261201-indian-ward6-holding482",
+      "title": "ইন্ডিয়ান ব্যাংক (Indian Bank) SARFAESI ই-নিলাম: বারুইপুর ৬ নং ওয়ার্ডে (হোল্ডিং ৪৮২) ২ কাঠা ৫ ছটাক জমিসহ বাড়ি",
+      "titleEn": "Indian Bank SARFAESI E-Auction: Land (2 Cottahs 5 Chitaks 35 Sq.Ft) & Building at Holding No. 482, Ward No. 6, Mouza Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "ওয়ার্ড নং ৬ (হোল্ডিং নং ৪৮২, মৌজা বারুইপুর, JL No. 31), বারুইপুর পৌরসভা, দক্ষিণ ২৪ পরগনা",
+      "locationArea": "Baruipur Ward 6",
+      "price": "ব্যাংক ই-নিলাম (১৪ ডিসেম্বর ২০২৬) — Baanknet / eAuctionsIndia",
+      "priceNum": 3500000,
+      "priceUnit": "total",
+      "configuration": "Land & Building (2 Cottahs 5 Chitaks 35 Sq. Ft.)",
+      "areaSqFt": "২ কাঠা ৫ ছটাক ৩৫ বর্গফুট জমি ও নির্মাণ",
+      "facing": "পৌরসভা এলাকা",
+      "floorInfo": "স্বতন্ত্র জমিসহ পাকা বাড়ি",
+      "possessionStatus": "ব্যাংক SARFAESI নিলাম (Baanknet / eAuctionsIndia ভেরিফায়েড)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "Indian Bank অথরাইজড অফিসার (Neeraj Kumar) নোটিস",
+      "bankLoanApproved": "আবেদন শেষ: ১২ ডিসেম্বর ২০২৬ | নিলাম: ১৪ ডিসেম্বর ২০২৬ (১১টা–৪টা)",
+      "amenities": [
+        "হোল্ডিং নং ৪৮২, ওয়ার্ড নং ৬, মৌজা বারুইপুর (JL No. 31)",
+        "ই-নিলামের তারিখ: ১৪ ডিসেম্বর ২০২৬ (সকাল ১১:০০ – বিকাল ৪:০০)",
+        "আবেদন ও EMD জমার শেষ তারিখ: ১২ ডিসেম্বর ২০২৬"
+      ],
+      "description": "ইন্ডিয়ান ব্যাংকের সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুর পৌরসভার ৬ নং ওয়ার্ডে (হোল্ডিং নং ৪৮২, মৌজা বারুইপুর, JL No. 31) ২ কাঠা ৫ ছটাক ৩৫ বর্গফুট জমিসহ বাড়ির ই-নিলাম। Baanknet পোর্টালে ১৪ ডিসেম্বর ২০২৬ তারিখে নিলাম অনুষ্ঠিত হবে।",
+      "imageUrl": "/images/baruipur-property-resale-house.jpg",
+      "images": [
+        "/images/baruipur-property-resale-house.jpg"
+      ],
+      "featured": true,
+      "contactPerson": "Indian Bank Authorised Officer (Baanknet)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১২-০১"
+    },
     {
       "id": "prop-brp-20261129-bob-subuddhipur",
       "title": "ব্যাংক অফ বরোদা (Bank of Baroda) ই-নিলাম: সুবুদ্ধিপুর, বারুইপুরে আবাসিক ফ্ল্যাট",

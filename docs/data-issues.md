@@ -1,15 +1,15 @@
 # Data Issues Report (`scripts/data-lint.js`)
 
-Generated: 2026-11-29T13:05:35.792Z
+Generated: 2026-12-01T06:22:18.908Z
 
 ## Computed Inventory Counts
 - Places: **35**
 - Organizations: **25**
 - Health Facilities: **33**
 - Doctors: **295**
-- Notices: **59**
-- Tenders: **70**
-- Properties: **45** (Bank Auctions: **9**)
+- Notices: **61**
+- Tenders: **72**
+- Properties: **10** (Bank Auctions: **10**)
 
 ## Findings
 
