@@ -167,6 +167,7 @@ async function crawlS24PgsNotices() {
           signatory: 'জেলা প্রশাসন / সংশ্লিষ্ট দপ্তর, দক্ষিণ ২৪ পরগনা',
           sourceUrl,
           sourceName: 's24pgs.gov.in',
+          status: 'active',
         });
       }
     }
@@ -188,7 +189,7 @@ async function crawlBaruipurMunicipality() {
   while ((m = linkRegex.exec(res.text)) !== null) {
     const href = m[1].startsWith('http') ? m[1] : `https://www.baruipurmunicipality.org.in/${m[1].replace(/^\//, '')}`;
     const titleText = stripTags(m[2]);
-    if (!titleText || titleText.length < 15 || titleText.length > 220) continue;
+    if (!titleText || titleText.length < 40 || titleText.length > 220) continue;
     foundNotices.push({
       id: `not-bm-${today.replace(/-/g, '')}-${slugify(titleText)}`,
       memoNo: `BM-LIVE-${today}`,
@@ -205,6 +206,7 @@ async function crawlBaruipurMunicipality() {
       signatory: 'বারুইপুর পৌরসভা',
       sourceUrl: href,
       sourceName: 'baruipurmunicipality.org.in',
+      status: 'active',
     });
   }
   return foundNotices.slice(0, 5);

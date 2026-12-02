@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:21:59.141Z",
+  "lastUpdated": "2026-12-02T11:50:22.614Z",
   "portalUrl": "https://s24pgs.gov.in",
   "departments": [
     {
@@ -94,6 +94,42 @@
     }
   ],
   "notices": [
+    {
+      "id": "not-gangasagar-it-equip-2026-1202",
+      "memoNo": "S24P/GSM-2027/IT-KIT/1202",
+      "departmentId": "district",
+      "departmentName": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসন (S24P)",
+      "title": "গঙ্গাসাগর মেলা ২০২৭ প্রস্তুতি: চেকপয়েন্টের জন্য কম্পিউটার, প্রিন্টার ভাড়া ও জরুরি কিট সরবরাহ বিজ্ঞপ্তি",
+      "titleEn": "Gangasagar Mela 2027 Preparation: IT Equipment Hire & Emergency Kits Supply Notice",
+      "category": "প্রশাসনিক ঘোষণা",
+      "publishedDate": "2026-12-02",
+      "publishedDateFormatted": "২ ডিসেম্বর ২০২৬",
+      "isUrgent": true,
+      "summary": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসনের উদ্যোগে গঙ্গাসাগর মেলা ২০২৭-এর বিভিন্ন চেকপয়েন্টের জন্য কম্পিউটার, ল্যাপটপ, প্রিন্টার ও জরুরি কিট সরবরাহের বিজ্ঞপ্তি প্রকাশ করা হয়েছে।",
+      "content": "জেলা প্রশাসনের অফিশিয়াল পোর্টাল s24pgs.gov.in-এ প্রকাশিত বিজ্ঞপ্তি অনুযায়ী মেলা চেকপয়েন্টের জন্য ডেস্কটপ, ল্যাপটপ ও মাল্টি-ফাংশন প্রিন্টার ভাড়া নেওয়ার শেষ তারিখ ৩ ডিসেম্বর এবং জরুরি কিট সরবরাহের শেষ তারিখ ৮ ডিসেম্বর ২০২৬।",
+      "signatory": "জেলা শাসক দপ্তর, দক্ষিণ ২৪ পরগনা",
+      "sourceUrl": "https://s24pgs.gov.in/notice_category/tenders/",
+      "sourceName": "s24pgs.gov.in",
+      "status": "active"
+    },
+    {
+      "id": "not-cu-baruipur-farm-lease-2026-1202",
+      "memoNo": "CU/BRP-FARM/LEASE/2026",
+      "departmentId": "sdo",
+      "departmentName": "বারুইপুর কৃষি খামার (কলকাতা বিশ্ববিদ্যালয়)",
+      "title": "বারুইপুর এগ্রিকালচারাল ফার্মে (কলকাতা বিশ্ববিদ্যালয়) বাগান ও পুকুর লিজ নিলাম সংক্রান্ত স্থানীয় বিজ্ঞপ্তি",
+      "titleEn": "Baruipur Agricultural Farm (University of Calcutta) Orchard & Pond Lease Auction Notice",
+      "category": "স্থানীয় নিলাম ও কৃষি",
+      "publishedDate": "2026-12-02",
+      "publishedDateFormatted": "২ ডিসেম্বর ২০২৬",
+      "isUrgent": false,
+      "summary": "বারুইপুর এগ্রিকালচারাল ফার্ম প্রাঙ্গণের ফলের বাগান ও পুকুর লিজ দেওয়ার জন্য স্থানীয় প্রতিষ্ঠানিক নিলাম বিজ্ঞপ্তি জারি করা হয়েছে।",
+      "content": "আগ্রহী স্থানীয় চাষি ও মৎস্যজীবীরা বারুইপুর কৃষি খামারের অফিসে নির্ধারিত নিয়মাবলী ও শর্তাবলী জেনে আবেদন করতে পারবেন।",
+      "signatory": "ফার্ম সুপারিনটেনডেন্ট, বারুইপুর এগ্রিকালচারাল ফার্ম",
+      "sourceUrl": "https://s24pgs.gov.in/",
+      "sourceName": "s24pgs.gov.in",
+      "status": "active"
+    },
     {
       "id": "not-dhgmch-housestaff-2026-1201",
       "memoNo": "DHGMC&H/HS-JR/2026/DEC",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:21:59.161Z",
+  "lastUpdated": "2026-12-02T11:50:22.635Z",
   "categories": [
     {
       "id": "bank_auction",
@@ -19,6 +19,144 @@
     "ফুলতলা মোড়"
   ],
   "properties": [
+    {
+      "id": "prop-brp-20261202-boi-plot-4616",
+      "title": "ব্যাংক অফ ইন্ডিয়া (Bank of India) SARFAESI ই-নিলাম: বারুইপুরে ৪,৬১৬ বর্গফুট আবাসিক প্লট / খালি জমি",
+      "titleEn": "Bank of India SARFAESI E-Auction: Vacant Residential Plot / Land (4,616 Sq.Ft) at Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "বারুইপুর, দক্ষিণ ২৪ পরগনা",
+      "locationArea": "Baruipur",
+      "price": "রিজার্ভ প্রাইজ: ₹২১.৪২ লক্ষ (SARFAESI ই-নিলাম)",
+      "priceNum": 2142000,
+      "priceUnit": "total",
+      "configuration": "Vacant Residential Plot / Land (4,616 Sq. Ft.)",
+      "areaSqFt": "৪,৬১৬ বর্গফুট (Physical Possession)",
+      "facing": "রাস্তা সংলগ্ন প্লট",
+      "floorInfo": "আবাসিক বাস্তু জমি",
+      "possessionStatus": "Physical Possession (FindAuction ভেরিফায়েড)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "Bank of India অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "নিলামের তারিখ: ৯ ডিসেম্বর ২০২৬ (পূর্ব মূল্য ₹২৩.৮০ লক্ষ থেকে হ্রাসপ্রাপ্ত)",
+      "amenities": [
+        "Physical Possession যুক্ত জমি",
+        "রিজার্ভ প্রাইজ: ₹২১,৪২,০০০ (নতুন হ্রাসপ্রাপ্ত মূল্য)",
+        "ই-নিলাম: ৯ ডিসেম্বর ২০২৬"
+      ],
+      "description": "ব্যাংক অফ ইন্ডিয়ার সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুরে ৪,৬১৬ বর্গফুট আবাসিক প্লটের ই-নিলাম। রিজার্ভ প্রাইজ ₹২৩.৮০ লক্ষ থেকে কমিয়ে ₹২১.৪২ লক্ষ করা হয়েছে। নিলাম তারিখ: ৯ ডিসেম্বর ২০২৬।",
+      "imageUrl": "/images/baruipur-property-land.jpg",
+      "images": [
+        "/images/baruipur-property-land.jpg"
+      ],
+      "featured": true,
+      "contactPerson": "Bank of India Authorised Officer (FindAuction)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১২-০২"
+    },
+    {
+      "id": "prop-brp-20261202-uco-commercial",
+      "title": "ইউকো ব্যাংক (UCO Bank) SARFAESI ই-নিলাম: বারুইপুরে বাণিজ্যিক জমি ও ভবন",
+      "titleEn": "UCO Bank SARFAESI E-Auction: Commercial Land and Building at Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "বারুইপুর, দক্ষিণ ২৪ পরগনা",
+      "locationArea": "Baruipur",
+      "price": "রিজার্ভ প্রাইজ: ₹২৬.৮৯ লক্ষ (SARFAESI ই-নিলাম)",
+      "priceNum": 2689000,
+      "priceUnit": "total",
+      "configuration": "Commercial Land & Building",
+      "areaSqFt": "বাণিজ্যিক জমি ও ভবন",
+      "facing": "প্রধান সড়ক সংলগ্ন",
+      "floorInfo": "বাণিজ্যিক ভবন",
+      "possessionStatus": "Symbolic Possession (ForeclosureIndia / FindAuction)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "UCO Bank অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "আবেদন শেষ: ১৭ ডিসেম্বর ২০২৬ | নিলাম: ১৮ ডিসেম্বর ২০২৬",
+      "amenities": [
+        "রিজার্ভ প্রাইজ: ₹২৬,৮৯,০০০",
+        "আবেদন শেষ: ১৭ ডিসেম্বর ২০২৬ | ই-নিলাম: ১৮ ডিসেম্বর ২০২৬"
+      ],
+      "description": "ইউকো ব্যাংকের অধীনে বারুইপুরে বাণিজ্যিক জমি ও ভবনের SARFAESI ই-নিলাম। রিজার্ভ প্রাইজ ₹২৬.৮৯ লক্ষ। আবেদন জমা দেওয়ার শেষ তারিখ ১৭ ডিসেম্বর এবং ই-নিলাম ১৮ ডিসেম্বর ২০২৬।",
+      "imageUrl": "/images/baruipur-property-commercial.jpg",
+      "images": [
+        "/images/baruipur-property-commercial.jpg"
+      ],
+      "featured": false,
+      "contactPerson": "UCO Bank Authorised Officer (FindAuction)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১২-০২"
+    },
+    {
+      "id": "prop-brp-20261202-pnb-flat-4643",
+      "title": "পাঞ্জাব ন্যাশনাল ব্যাংক (PNB) SARFAESI রি-অকশন: বারুইপুরে আবাসিক ফ্ল্যাট",
+      "titleEn": "PNB SARFAESI Re-Auction: Residential Flat at Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "বারুইপুর, দক্ষিণ ২৪ পরগনা",
+      "locationArea": "Baruipur",
+      "price": "রিজার্ভ প্রাইজ: ₹৪৬.৪৩ লক্ষ (SARFAESI রি-অকশন)",
+      "priceNum": 4643000,
+      "priceUnit": "total",
+      "configuration": "Residential Flat (Physical Possession)",
+      "areaSqFt": "প্রশস্ত আবাসিক ফ্ল্যাট",
+      "facing": "আবাসিক কমপ্লেক্স",
+      "floorInfo": "আবাসিক অ্যাপার্টমেন্ট",
+      "possessionStatus": "Physical Possession (FindAuction ভেরিফায়েড)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক রি-অকশন",
+      "approvalStatus": "PNB অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "ই-নিলাম: ১৮ ডিসেম্বর ২০২৬",
+      "amenities": [
+        "Physical Possession যুক্ত আবাসিক ফ্ল্যাট",
+        "রিজার্ভ প্রাইজ: ₹৪৬,৪৩,০০০ | ই-নিলাম: ১৮ ডিসেম্বর ২০২৬"
+      ],
+      "description": "পাঞ্জাব ন্যাশনাল ব্যাংকের সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুরে আবাসিক ফ্ল্যাটের রি-অকশন। ফিজিক্যাল পজেশনসহ রিজার্ভ প্রাইজ ₹৪৬.৪৩ লক্ষ। নিলাম তারিখ ১৮ ডিসেম্বর ২০২৬।",
+      "imageUrl": "/images/baruipur-property-flat.jpg",
+      "images": [
+        "/images/baruipur-property-flat.jpg"
+      ],
+      "featured": false,
+      "contactPerson": "PNB Authorised Officer (ibapi.in)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১২-০২"
+    },
+    {
+      "id": "prop-brp-20261202-boi-geetanjali-kalyanpur",
+      "title": "ব্যাংক অফ ইন্ডিয়া (Bank of India) SARFAESI ই-নিলাম: কল্যাণপুর / গীতাঞ্জলি গার্ডেনে আবাসিক ফ্ল্যাট",
+      "titleEn": "Bank of India SARFAESI E-Auction: Residential Flat at Geetanjali Garden, Kalyanpur, Baruipur",
+      "category": "bank_auction",
+      "categoryNameBn": "ব্যাংক নিলাম সম্পত্তি (Bank Auction)",
+      "location": "কল্যাণপুর (গীতাঞ্জলি গার্ডেন), বারুইপুর, দক্ষিণ ২৪ পরগনা",
+      "locationArea": "Kalyanpur",
+      "price": "রিজার্ভ প্রাইজ: ₹২০.৪৮ লক্ষ – ₹২১.৬৭ লক্ষ (SARFAESI ই-নিলাম)",
+      "priceNum": 2048000,
+      "priceUnit": "total",
+      "configuration": "2 BHK Residential Flat (~838–900 Sq. Ft.)",
+      "areaSqFt": "৮৩৮ – ৯০০ বর্গফুট",
+      "facing": "পূর্ব/দক্ষিণমুখী",
+      "floorInfo": "গীতাঞ্জলি গার্ডেন আবাসন",
+      "possessionStatus": "Symbolic Possession (FindAuction ভেরিফায়েড)",
+      "reraStatus": "SARFAESI Act 2002 অফিসিয়াল ব্যাংক নিলাম",
+      "approvalStatus": "Bank of India অথরাইজড অফিসার নোটিস",
+      "bankLoanApproved": "ই-নিলাম: ২৪ ডিসেম্বর ২০২৬",
+      "amenities": [
+        "কল্যাণপুর গীতাঞ্জলি গার্ডেন আবাসিক এলাকা",
+        "আয়তন: ~৮৩৮–৯০০ বর্গফুট | রিজার্ভ প্রাইজ: ₹২০.৪৮ লক্ষ থেকে",
+        "ই-নিলাম: ২৪ ডিসেম্বর ২০২৬"
+      ],
+      "description": "ব্যাংক অফ ইন্ডিয়ার সারফেইসি অ্যাক্ট ২০০২ অনুসারে বারুইপুর-কল্যাণপুর এলাকার গীতাঞ্জলি গার্ডেন আবাসনে প্রায় ৮৩৮–৯০০ বর্গফুট ফ্ল্যাটের ই-নিলাম। রিজার্ভ প্রাইজ ₹২০.৪৮ লক্ষ – ₹২১.৬৭ লক্ষ। নিলাম তারিখ ২৪ ডিসেম্বর ২০২৬।",
+      "imageUrl": "/images/baruipur-property-flat.jpg",
+      "images": [
+        "/images/baruipur-property-flat.jpg"
+      ],
+      "featured": true,
+      "contactPerson": "Bank of India Authorised Officer (FindAuction)",
+      "contactPhone": "",
+      "contactWhatsapp": "",
+      "publishedAt": "২০২৬-১২-০২"
+    },
     {
       "id": "prop-brp-20261201-indian-ward6-holding482",
       "title": "ইন্ডিয়ান ব্যাংক (Indian Bank) SARFAESI ই-নিলাম: বারুইপুর ৬ নং ওয়ার্ডে (হোল্ডিং ৪৮২) ২ কাঠা ৫ ছটাক জমিসহ বাড়ি",

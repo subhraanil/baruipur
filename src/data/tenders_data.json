@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:21:59.157Z",
+  "lastUpdated": "2026-12-02T11:50:22.632Z",
   "portalUrl": "https://wbtenders.gov.in",
   "authorities": [
     {
@@ -94,6 +94,42 @@
     }
   ],
   "tenders": [
+    {
+      "id": "ten-s24p-pwd-garia-mathurapur-2026-1202",
+      "nitNumber": "WBPWD/S24P/BRP-GM/e-NIT/2026-27",
+      "authorityId": "pwd",
+      "authorityName": "পূর্ত দপ্তর (PWD South 24 Parganas Division)",
+      "department": "পশ্চিমবঙ্গ পূর্ত দপ্তর (WBPWD)",
+      "title": "বারুইপুর ও গড়িয়া-মথুরাপুর রোড সংলগ্ন সড়ক সংস্কার, গর্ত ভরাট ও রক্ষণাবেক্ষণ ই-টেন্ডার",
+      "titleEn": "PWD South 24 Parganas Road Repair & Patch-Work Maintenance along Baruipur & Garia-Mathurapur Road",
+      "category": "রাস্তা ও কালভার্ট সংস্কার",
+      "location": "বারুইপুর ও গড়িয়া-মথুরাপুর রোড, দক্ষিণ ২৪ পরগনা",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "২% EMD",
+      "publishDate": "২০২৬-১২-০২",
+      "closingDate": "২০২৬-১২-৩০",
+      "status": "active",
+      "eligibility": "tenders.wb.gov.in তালিকাভুক্ত PWD সিভিল ও রোড কন্ট্রাক্টর।",
+      "sourceUrl": "https://tenders.wb.gov.in"
+    },
+    {
+      "id": "ten-s24p-gsm-kits-2026-1202",
+      "nitNumber": "S24P/GSM-2027/EMERG-KITS/NIT",
+      "authorityId": "s24p-district",
+      "authorityName": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসন (s24pgs.gov.in)",
+      "department": "জেলা দুর্যোগ ব্যবস্থাপনা ও মেলা দপ্তর",
+      "title": "গঙ্গাসাগর মেলা ২০২৭ উপলক্ষে জরুরি কিট (Emergency Kits) সরবরাহের ই-টেন্ডার",
+      "titleEn": "e-Tender for Supply of Emergency Kits for Gangasagar Mela 2027",
+      "category": "জরুরি সরবরাহ ও মেলা",
+      "location": "দক্ষিণ ২৪ পরগনা জেলা সদর / মেলা প্রাঙ্গণ",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "দরপত্র নথি অনুযায়ী",
+      "publishDate": "২০২৬-১২-০২",
+      "closingDate": "২০২৬-১২-০৮",
+      "status": "active",
+      "eligibility": "যোগ্য সরবরাহকারী ও নথিভুক্ত ভেন্ডার।",
+      "sourceUrl": "https://s24pgs.gov.in/notice_category/tenders/"
+    },
     {
       "id": "ten-brp-ps-2026-1201-gp-dev",
       "nitNumber": "BRP/PS-DEV/e-NIT/2026-27",
