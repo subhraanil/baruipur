@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T11:50:22.632Z",
+  "lastUpdated": "2026-12-03T02:46:13.093Z",
   "portalUrl": "https://wbtenders.gov.in",
   "authorities": [
     {
@@ -94,6 +94,24 @@
     }
   ],
   "tenders": [
+    {
+      "id": "ten-s24p-20261127-notice-inviting-e-tender-for-supply-installation",
+      "nitNumber": "S24P/20261127",
+      "authorityId": "s24p-district",
+      "authorityName": "দক্ষিণ ২৪ পরগনা জেলা প্রশাসন (s24pgs.gov.in)",
+      "department": "দক্ষিণ ২৪ পরগনা জেলা ও মহকুমা দপ্তর",
+      "title": "NOTICE INVITING e-TENDER FOR SUPPLY, INSTALLATION, TESTING &#038; COMMISSIONING OF IT NETWORKING AND COMPUTING INFRASTRUCTURE AT D.I.O, N.I.C OFFICE, SOUTH 24 PARGANAS.",
+      "titleEn": "NOTICE INVITING e-TENDER FOR SUPPLY, INSTALLATION, TESTING &#038; COMMISSIONING OF IT NETWORKING AND COMPUTING INFRASTRUCTURE AT D.I.O, N.I.C OFFICE, SOUTH 24 PARGANAS.",
+      "category": "জেলা ও মহকুমা ই-টেন্ডার",
+      "location": "বারুইপুর / দক্ষিণ ২৪ পরগনা",
+      "estimatedValue": "অফিশিয়াল NIT দ্রষ্টব্য",
+      "emdAmount": "দরপত্র নথি অনুযায়ী",
+      "publishDate": "২০২৬-১১-২৭",
+      "closingDate": "২০২৬-১২-২০",
+      "status": "active",
+      "eligibility": "সংশ্লিষ্ট সরকারি তালিকাভুক্ত ঠিকাদার ও সংস্থা।",
+      "sourceUrl": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2026/11/17957831996754.pdf"
+    },
     {
       "id": "ten-s24p-pwd-garia-mathurapur-2026-1202",
       "nitNumber": "WBPWD/S24P/BRP-GM/e-NIT/2026-27",
