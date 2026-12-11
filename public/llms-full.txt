@@ -1,6 +1,6 @@
 # বারুইপুর Baruipur - Complete Regional News & Information Corpus
 # Website: https://baruipur.online
-# Last Updated: 2026-12-10T18:38:58.230Z
+# Last Updated: 2026-12-11T19:54:33.684Z
 # Total Articles: 91
 # Total Key Landmarks: 35
 # Total Organizations & Clubs: 25
